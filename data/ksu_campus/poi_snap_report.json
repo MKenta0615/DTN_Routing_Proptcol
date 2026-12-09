@@ -1,0 +1,74 @@
+{
+ "poi_kamiyama_hall.wkt": {
+  "name": "神山ホール",
+  "orig": [
+   574.99,
+   689.55
+  ],
+  "snapped": [
+   588.673,
+   691.764
+  ],
+  "snap_dist_m": 13.861
+ },
+ "poi_ichibariki.wkt": {
+  "name": "壱馬力",
+  "orig": [
+   618.77,
+   561.96
+  ],
+  "snapped": [
+   616.035,
+   560.853
+  ],
+  "snap_dist_m": 2.951
+ },
+ "poi_banyukan.wkt": {
+  "name": "万有館",
+  "orig": [
+   709.98,
+   700.64
+  ],
+  "snapped": [
+   707.244,
+   712.843
+  ],
+  "snap_dist_m": 12.506
+ },
+ "poi_sansaro.wkt": {
+  "name": "三叉路",
+  "orig": [
+   643.4,
+   687.33
+  ],
+  "snapped": [
+   643.398,
+   687.327
+  ],
+  "snap_dist_m": 0.004
+ },
+ "poi_sagittarius.wkt": {
+  "name": "サギタリウス館",
+  "orig": [
+   726.4,
+   567.51
+  ],
+  "snapped": [
+   726.397,
+   546.43
+  ],
+  "snap_dist_m": 21.08
+ },
+ "poi_bldg12.wkt": {
+  "name": "12号館",
+  "orig": [
+   708.16,
+   526.46
+  ],
+  "snapped": [
+   698.123,
+   534.227
+  ],
+  "snap_dist_m": 12.691
+ }
+}

@@ -1,0 +1,32 @@
+#
+# 神山祭1日シミュレーション: 模擬店の情報と口コミ (500人版)
+#  I: 模擬店(535-570) -> 来場者(0-499)。売り切れ・待ち時間の通知。
+#     10-20秒おき(約2,200通)、1-5KB、TTL 30分(Group4-9)。
+#  R: 来場者(0-499) -> 来場者(0-499)。模擬店の口コミ(文章+小さい写真)。
+#     12-24秒おき(約1,800通)、5-30KB、TTL 120分(Group1)。
+#     来場者1人あたりの投稿数を、以前の300人版(20-40秒おき)と同じにするため、
+#     来場者が500/300倍になった分だけ間隔を縮めている。
+# ※ host範囲は上限を含まない: 535,571 = 535..570 / 0,500 = 0..499
+#
+Events.nrof = 2
+Events1.class = MessageEventGenerator
+Events1.hosts = 535, 571
+Events1.tohosts = 0, 500
+Events1.interval = 10, 20
+Events1.size = 1k, 5k
+Events1.prefix = I
+
+Events2.class = MessageEventGenerator
+Events2.hosts = 0, 500
+Events2.tohosts = 0, 500
+Events2.interval = 12, 24
+Events2.size = 5k, 30k
+Events2.prefix = R
+
+Group4.msgTtl = 30
+Group5.msgTtl = 30
+Group6.msgTtl = 30
+Group7.msgTtl = 30
+Group8.msgTtl = 30
+Group9.msgTtl = 30
+Group1.msgTtl = 120

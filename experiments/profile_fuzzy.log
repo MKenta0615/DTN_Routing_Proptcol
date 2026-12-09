@@ -1,0 +1,3 @@
+jobs: 1  (routers: ProphetRouterFuzzy / seeds: 1 / parallel: 1)
+start profile_fuzzy_ProphetRouterFuzzy_seed1
+end   profile_fuzzy_ProphetRouterFuzzy_seed1 (exit 0)

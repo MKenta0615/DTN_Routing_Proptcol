@@ -1,0 +1,142 @@
+[
+ {
+  "id": "128515362",
+  "highway": "track",
+  "bucket": "roads",
+  "npts": 10,
+  "first": [
+   960.803,
+   624.09
+  ],
+  "last": [
+   995.462,
+   566.4
+  ]
+ },
+ {
+  "id": "128515412",
+  "highway": "track",
+  "bucket": "roads",
+  "npts": 14,
+  "first": [
+   995.462,
+   566.4
+  ],
+  "last": [
+   1022.825,
+   390.002
+  ]
+ },
+ {
+  "id": "128515592",
+  "highway": "track",
+  "bucket": "roads",
+  "npts": 24,
+  "first": [
+   995.462,
+   566.4
+  ],
+  "last": [
+   1233.516,
+   667.357
+  ]
+ },
+ {
+  "id": "128515653",
+  "highway": "track",
+  "bucket": "roads",
+  "npts": 44,
+  "first": [
+   1022.825,
+   390.002
+  ],
+  "last": [
+   1137.747,
+   365.595
+  ]
+ },
+ {
+  "id": "128515792",
+  "highway": "track",
+  "bucket": "roads",
+  "npts": 202,
+  "first": [
+   1241.725,
+   955.806
+  ],
+  "last": [
+   1580.108,
+   306.796
+  ]
+ },
+ {
+  "id": "242496473",
+  "highway": "steps",
+  "bucket": "pedestrian_paths",
+  "npts": 5,
+  "first": [
+   412.641,
+   954.696
+  ],
+  "last": [
+   405.344,
+   1027.918
+  ]
+ },
+ {
+  "id": "1148278475",
+  "highway": "track",
+  "bucket": "roads",
+  "npts": 8,
+  "first": [
+   953.506,
+   762.767
+  ],
+  "last": [
+   1056.572,
+   822.676
+  ]
+ },
+ {
+  "id": "1148278476",
+  "highway": "track",
+  "bucket": "roads",
+  "npts": 10,
+  "first": [
+   1070.253,
+   814.91
+  ],
+  "last": [
+   1192.472,
+   997.964
+  ]
+ },
+ {
+  "id": "1148278479",
+  "highway": "footway",
+  "bucket": "pedestrian_paths",
+  "npts": 10,
+  "first": [
+   961.715,
+   293.483
+  ],
+  "last": [
+   1103.088,
+   309.015
+  ]
+ },
+ {
+  "id": "1148278480",
+  "highway": "footway",
+  "bucket": "pedestrian_paths",
+  "npts": 15,
+  "first": [
+   1048.363,
+   241.34
+  ],
+  "last": [
+   1160.549,
+   398.878
+  ]
+ }
+]

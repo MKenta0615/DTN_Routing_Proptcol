@@ -1,0 +1,100 @@
+#
+# サンガスタジアム by KYOCERA の試合日シナリオ (群集シミュレータ JuPedSim の軌跡を再生)
+#
+# 観客の動き : crowd/sanga_crowd.py が作る軌跡 (crowd/out/sanga_trace_seed<k>.txt)
+# メッセージ : 売店の口コミ。売店での滞在を終えた観客が、その時刻に会場内にいる他の観客3人へ送る
+#              (crowd/out/sanga_reviews_seed<k>.txt, 軌跡と同時に生成される外部イベント)
+#
+# 使い方 (いつもの形):
+#   1) 軌跡を作る:  crowd/.venv/bin/python crowd/sanga_crowd.py --seed 1      (crowd/out/ に出力)
+#   2) ONE を回す:  java -Djava.util.Arrays.useLegacyMergeSort=true -cp "lib/*:." core.DTNSim -b 3 \
+#                        default_settings_Sanga.txt crowd/out/sanga_settings_seed1.txt
+#      -b 3 は Group.router の3手法を順に1回ずつ(-b 1 なら最初の ProphetV2Router だけ)。
+#      sanga_settings_seed1.txt が、シード・ノード数・世界の大きさ・軌跡/口コミのファイルを上書きする。
+#   (experiments/run_sanga.sh は、これを手法 x シードで並列に回すためのもの)
+# 下の Group1.nrofHosts / worldSize / ExternalMovement.file / Events1.filePath は、上書きが無いときの
+# 既定値(crowd の試験生成: 来場1500人・ONEノード300)。
+#
+# 時間軸 [秒] (t=0 はキックオフの100分前):
+#   キックオフ 6000 / 前半終了 8760 / 後半開始 9660 / 試合終了 12480 / 終了 16080
+#
+## Scenario settings
+Scenario.name = Sanga_%%Group.router%%_seed%%MovementModel.rngSeed%%
+Scenario.simulateConnections = true
+Scenario.updateInterval = 0.5
+Scenario.endTime = 16080
+
+## Interface settings (スマホのBluetooth)
+btInterface.type = SimpleBroadcastInterface
+btInterface.transmitSpeed = 250k
+btInterface.transmitRange = 10
+
+## Router settings (比較する3手法。使うのは Group.router で指定した1つだけ)
+ProphetV2Router.secondsInTimeUnit = 30
+ProphetV2Router.beta = 0.25
+
+ProphetRouterFuzzy.secondsInTimeUnit = 30
+ProphetRouterFuzzy.beta = 0.25
+ProphetRouterFuzzy.weightBattery = 0.5
+ProphetRouterFuzzy.weightPred = 0.5
+
+E_ProphetRouter.secondsInTimeUnit = 30
+E_ProphetRouter.beta = 0.25
+E_ProphetRouter.threshold = 0.2
+E_ProphetRouter.battery_level_threshold = 1000
+E_ProphetRouter.transmissionFactor = 1
+
+## Common Group settings
+# 配列の3手法。-b 3 で順に実行、-b 1 だと先頭だけ
+Group.router = [ProphetV2Router; E_ProphetRouter; ProphetRouterFuzzy]
+Group.nrofInterfaces = 1
+Group.interface1 = btInterface
+Group.bufferSize = 5M
+# msgTtl は分単位。口コミはハーフタイム(15分)や入場待ちの間に役立つ情報なので30分
+Group.msgTtl = 30
+# --- エネルギー(電池) ---
+# 初期電池は端末ごとにばらつく: 2000〜5000 の一様分布 (= 満充電の40〜100%。極端に低い人は少ない想定)。
+# 範囲の値は仮定。論文では明記し、必要なら範囲を変えた感度分析をする。
+Group.initialEnergy = 2000, 5000
+# 消費量(ONEのEnergyModel): スキャン = scanEnergy x 秒、転送 = transmitEnergy x 転送中の秒、
+# 新しい接続1回 = scanResponseEnergy。スキャンだけで 0.07 x 16080秒 = 約1126 (満充電の約22%)。
+# 送信はスキャンの5倍の電力とした(仮定)。E-Prophet の閾値 1000 は満充電の20%。
+Group.scanEnergy = 0.07
+Group.scanResponseEnergy = 0.07
+Group.transmitEnergy = 0.35
+Group.baseEnergy = 0.01
+
+Scenario.nrofHostGroups = 1
+
+# Group1: 観客のうちアプリ(Bluetooth)を使う人 = ONEのノード。軌跡ファイルの 0..N-1 番
+Group1.groupID = fan
+Group1.nrofHosts = 300
+Group1.movementModel = ExternalMovement
+
+ExternalMovement.file = crowd/out/sanga_trace_seed1.txt
+ExternalMovement.nrofPreload = 20
+
+## Message creation: 売店の口コミ (外部イベントファイル)
+Events.nrof = 1
+Events1.class = ExternalEventsQueue
+Events1.filePath = crowd/out/sanga_reviews_seed1.txt
+
+## Movement & World settings
+MovementModel.rngSeed = 1
+MovementModel.worldSize = 1049, 359
+MovementModel.warmup = 0
+
+## Optimization settings
+Optimization.cellSizeMult = 5
+Optimization.randomizeUpdateOrder = true
+
+## Reports
+# DeliveredMessagesReport(到達したメッセージごとの時刻・遅延) と CreatedMessagesReport(作成時刻)
+# から、入場/ハーフタイム/退場ごとの配送率を後で集計できる。
+Report.nrofReports = 4
+Report.reportDir = reports/
+Report.report1 = MessageStatsReport
+Report.report2 = EnergyLevelReport
+Report.report3 = DeliveredMessagesReport
+Report.report4 = CreatedMessagesReport
+Report.granularity = 600

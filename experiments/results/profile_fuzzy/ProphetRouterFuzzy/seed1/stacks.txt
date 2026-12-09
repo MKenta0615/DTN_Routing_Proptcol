@@ -1,0 +1,2850 @@
+#sample 1 29869.3 22578: 2.46 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28009804.60ms elapsed=29883.40s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at core.DTNHost.getConnections(DTNHost.java:179)
+	at routing.ActiveRouter.getConnections(ActiveRouter.java:171)
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:364)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29883.35s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+----
+#sample 2 29869.3 22578: 2.46 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28013722.02ms elapsed=29887.54s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:370)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29887.49s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+----
+#sample 3 29869.3 22578: 2.46 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28017646.96ms elapsed=29891.67s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at interfaces.SimpleBroadcastInterface.update(SimpleBroadcastInterface.java:93)
+	at core.DTNHost.update(DTNHost.java:338)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29891.62s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+"Finalizer" #5 [31235] daemon prio=8 os_prio=31 cpu=0.07ms elapsed=29891.62s tid=0x0000000105570e40 nid=31235 in Object.wait()  [0x000000016bc2a000]
+----
+#sample 4 29869.3 22578: 2.46 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28021573.13ms elapsed=29895.82s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29895.77s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 5 29869.3 22578: 2.46 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28025538.80ms elapsed=29899.94s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.getRelayFitness(ProphetRouterFuzzy.java:219)
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:306)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29899.89s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+----
+#sample 6 29869.3 22578: 2.46 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28029515.11ms elapsed=29904.07s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29904.03s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 7 29869.3 22578: 2.46 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28033491.37ms elapsed=29908.21s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.updateTransitivePreds(ProphetRouterFuzzy.java:193)
+	at routing.ProphetRouterFuzzy.changedConnection(ProphetRouterFuzzy.java:159)
+	at core.DTNHost.connectionUp(DTNHost.java:163)
+	at core.NetworkInterface.connect(NetworkInterface.java:317)
+	at interfaces.SimpleBroadcastInterface.connect(SimpleBroadcastInterface.java:59)
+	at interfaces.SimpleBroadcastInterface.update(SimpleBroadcastInterface.java:93)
+	at core.DTNHost.update(DTNHost.java:338)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29908.16s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+----
+#sample 8 29869.3 22578: 2.46 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28037453.53ms elapsed=29912.35s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.valuesToArray(java.base@21.0.4/HashMap.java:980)
+	at java.util.HashMap$Values.toArray(java.base@21.0.4/HashMap.java:1058)
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:117)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29912.30s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 9 29869.3 22578: 2.46 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28041034.75ms elapsed=29916.49s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at core.DTNHost.getConnections(DTNHost.java:179)
+	at routing.ActiveRouter.getConnections(ActiveRouter.java:171)
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:364)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29916.44s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+----
+#sample 10 29869.3 22578: 2.46 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28044866.72ms elapsed=29920.63s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:370)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29920.59s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+----
+#sample 11 29869.3 22578: 2.46 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28048831.17ms elapsed=29924.80s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at core.DTNHost.getConnections(DTNHost.java:179)
+	at routing.ActiveRouter.getConnections(ActiveRouter.java:171)
+	at routing.ActiveRouter.isTransferring(ActiveRouter.java:536)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:109)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29924.75s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 12 29869.3 22578: 2.46 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28052779.86ms elapsed=29928.93s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.getRelayFitness(ProphetRouterFuzzy.java:219)
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:306)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29928.88s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+----
+#sample 13 29929.3 22697: 1.98 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28056751.52ms elapsed=29933.07s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29933.02s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 14 29929.3 22697: 1.98 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28060699.75ms elapsed=29937.20s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:370)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29937.16s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+----
+#sample 15 29929.3 22697: 1.98 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28064625.86ms elapsed=29941.34s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at interfaces.SimpleBroadcastInterface.update(SimpleBroadcastInterface.java:93)
+	at core.DTNHost.update(DTNHost.java:338)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29941.29s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+"Finalizer" #5 [31235] daemon prio=8 os_prio=31 cpu=0.07ms elapsed=29941.29s tid=0x0000000105570e40 nid=31235 in Object.wait()  [0x000000016bc2a000]
+----
+#sample 16 29929.3 22697: 1.98 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28068579.68ms elapsed=29945.48s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:370)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29945.43s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+----
+#sample 17 29929.3 22697: 1.98 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28072506.43ms elapsed=29949.62s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at interfaces.SimpleBroadcastInterface.update(SimpleBroadcastInterface.java:93)
+	at core.DTNHost.update(DTNHost.java:338)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29949.57s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+"Finalizer" #5 [31235] daemon prio=8 os_prio=31 cpu=0.07ms elapsed=29949.57s tid=0x0000000105570e40 nid=31235 in Object.wait()  [0x000000016bc2a000]
+----
+#sample 18 29929.3 22697: 1.98 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28076439.87ms elapsed=29953.76s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:370)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29953.71s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+----
+#sample 19 29929.3 22697: 1.98 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28080373.05ms elapsed=29957.90s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at core.DTNHost.getConnections(DTNHost.java:179)
+	at routing.ActiveRouter.getConnections(ActiveRouter.java:171)
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:364)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29957.85s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+----
+#sample 20 29929.3 22697: 1.98 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28084305.95ms elapsed=29962.03s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at interfaces.SimpleBroadcastInterface.connect(SimpleBroadcastInterface.java:48)
+	at interfaces.SimpleBroadcastInterface.update(SimpleBroadcastInterface.java:93)
+	at core.DTNHost.update(DTNHost.java:338)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29961.98s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 21 29929.3 22697: 1.98 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28088240.53ms elapsed=29966.16s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.MessageRouter.getFreeBufferSize(MessageRouter.java:273)
+	at routing.ActiveRouter.makeRoomForMessage(ActiveRouter.java:278)
+	at routing.ActiveRouter.checkReceiving(ActiveRouter.java:259)
+	at routing.ActiveRouter.receiveMessage(ActiveRouter.java:136)
+	at core.DTNHost.receiveMessage(DTNHost.java:451)
+	at core.CBRConnection.startTransfer(CBRConnection.java:53)
+	at routing.ActiveRouter.startTransfer(ActiveRouter.java:194)
+	at routing.ActiveRouter.tryMessagesForConnected(ActiveRouter.java:392)
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:325)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+----
+#sample 22 29929.3 22697: 1.98 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28092156.11ms elapsed=29970.30s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ActiveRouter.tryMessagesForConnected(ActiveRouter.java:389)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29970.25s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+----
+#sample 23 29929.3 22697: 1.98 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28096066.04ms elapsed=29974.43s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at interfaces.SimpleBroadcastInterface.update(SimpleBroadcastInterface.java:93)
+	at core.DTNHost.update(DTNHost.java:338)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29974.39s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+"Finalizer" #5 [31235] daemon prio=8 os_prio=31 cpu=0.07ms elapsed=29974.39s tid=0x0000000105570e40 nid=31235 in Object.wait()  [0x000000016bc2a000]
+----
+#sample 24 29929.3 22697: 1.98 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28099986.32ms elapsed=29978.57s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:370)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29978.52s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+----
+#sample 25 29929.3 22697: 1.98 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28103895.53ms elapsed=29982.70s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ActiveRouter.checkReceiving(ActiveRouter.java:236)
+	at routing.ActiveRouter.receiveMessage(ActiveRouter.java:136)
+	at core.DTNHost.receiveMessage(DTNHost.java:451)
+	at core.CBRConnection.startTransfer(CBRConnection.java:53)
+	at routing.ActiveRouter.startTransfer(ActiveRouter.java:194)
+	at routing.ActiveRouter.tryMessagesForConnected(ActiveRouter.java:392)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+----
+#sample 26 29929.3 22697: 1.98 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28107790.56ms elapsed=29986.84s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.ArrayList.grow(java.base@21.0.4/ArrayList.java:239)
+	at java.util.ArrayList.addAll(java.base@21.0.4/ArrayList.java:760)
+	at core.DTNHost.getConnections(DTNHost.java:178)
+	at routing.ActiveRouter.getConnections(ActiveRouter.java:171)
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:364)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29986.79s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 27 29929.3 22697: 1.98 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28111710.23ms elapsed=29990.99s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at core.DTNHost.getConnections(DTNHost.java:179)
+	at routing.ActiveRouter.getConnections(ActiveRouter.java:171)
+	at routing.ActiveRouter.isTransferring(ActiveRouter.java:536)
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:293)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29990.94s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+----
+#sample 28 29989.3 22837: 2.34 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28115617.07ms elapsed=29995.10s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.ageDeliveryPreds(ProphetRouterFuzzy.java:205)
+	at routing.ProphetRouterFuzzy.getPredFor(ProphetRouterFuzzy.java:170)
+	at routing.ProphetRouterFuzzy.getRelayFitness(ProphetRouterFuzzy.java:219)
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:305)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29995.06s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+----
+#sample 29 29989.3 22837: 2.34 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28119532.59ms elapsed=29999.25s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at core.DTNHost.getConnections(DTNHost.java:179)
+	at routing.ActiveRouter.getConnections(ActiveRouter.java:171)
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:364)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=29999.20s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+----
+#sample 30 29989.3 22837: 2.34 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28123455.27ms elapsed=30003.39s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at core.Message.copyFrom(Message.java:270)
+	at core.Message.replicate(Message.java:341)
+	at core.CBRConnection.startTransfer(CBRConnection.java:52)
+	at routing.ActiveRouter.startTransfer(ActiveRouter.java:194)
+	at routing.ActiveRouter.tryMessagesForConnected(ActiveRouter.java:392)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+----
+#sample 31 29989.3 22837: 2.34 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28127384.12ms elapsed=30007.53s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.ageDeliveryPreds(ProphetRouterFuzzy.java:205)
+	at routing.ProphetRouterFuzzy.getPredFor(ProphetRouterFuzzy.java:170)
+	at routing.ProphetRouterFuzzy.getRelayFitness(ProphetRouterFuzzy.java:219)
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:305)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30007.48s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+----
+#sample 32 29989.3 22837: 2.34 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28131340.16ms elapsed=30011.66s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30011.62s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 33 29989.3 22837: 2.34 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28135152.81ms elapsed=30015.80s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:109)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30015.75s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+----
+#sample 34 29989.3 22837: 2.34 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28139098.29ms elapsed=30019.93s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.getNode(java.base@21.0.4/HashMap.java:587)
+	at java.util.HashMap.containsKey(java.base@21.0.4/HashMap.java:602)
+	at routing.MessageRouter.hasMessage(MessageRouter.java:201)
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:300)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30019.89s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+----
+#sample 35 29989.3 22837: 2.34 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28143040.73ms elapsed=30024.07s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at interfaces.SimpleBroadcastInterface.update(SimpleBroadcastInterface.java:93)
+	at core.DTNHost.update(DTNHost.java:338)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30024.02s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+"Finalizer" #5 [31235] daemon prio=8 os_prio=31 cpu=0.07ms elapsed=30024.02s tid=0x0000000105570e40 nid=31235 in Object.wait()  [0x000000016bc2a000]
+----
+#sample 36 29989.3 22837: 2.34 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28146950.56ms elapsed=30028.20s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.ageDeliveryPreds(ProphetRouterFuzzy.java:205)
+	at routing.ProphetRouterFuzzy.getPredFor(ProphetRouterFuzzy.java:170)
+	at routing.ProphetRouterFuzzy.getRelayFitness(ProphetRouterFuzzy.java:219)
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:305)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30028.15s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+----
+#sample 37 29989.3 22837: 2.34 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28150880.04ms elapsed=30032.35s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30032.30s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 38 29989.3 22837: 2.34 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28154809.94ms elapsed=30036.48s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.getRelayFitness(ProphetRouterFuzzy.java:219)
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:305)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30036.43s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+----
+#sample 39 29989.3 22837: 2.34 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28158772.17ms elapsed=30040.61s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.getRelayFitness(ProphetRouterFuzzy.java:219)
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:306)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30040.56s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+----
+#sample 40 29989.3 22837: 2.34 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28162735.61ms elapsed=30044.74s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.valuesToArray(java.base@21.0.4/HashMap.java:980)
+	at java.util.HashMap$Values.toArray(java.base@21.0.4/HashMap.java:1058)
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:117)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30044.69s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 41 29989.3 22837: 2.34 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28166697.14ms elapsed=30048.86s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at core.DTNHost.getConnections(DTNHost.java:179)
+	at routing.ActiveRouter.getConnections(ActiveRouter.java:171)
+	at routing.ActiveRouter.isTransferring(ActiveRouter.java:536)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:109)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30048.81s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 42 30049.4 22966: 2.14 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28170629.06ms elapsed=30052.98s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at core.Message.copyFrom(Message.java:270)
+	at core.Message.replicate(Message.java:341)
+	at core.CBRConnection.startTransfer(CBRConnection.java:52)
+	at routing.ActiveRouter.startTransfer(ActiveRouter.java:194)
+	at routing.ActiveRouter.tryMessagesForConnected(ActiveRouter.java:392)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+----
+#sample 43 30049.4 22966: 2.14 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28174555.26ms elapsed=30057.11s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30057.06s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 44 30049.4 22966: 2.14 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28178495.05ms elapsed=30061.23s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.getNode(java.base@21.0.4/HashMap.java:587)
+	at java.util.HashMap.containsKey(java.base@21.0.4/HashMap.java:602)
+	at routing.MessageRouter.hasMessage(MessageRouter.java:201)
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:300)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30061.18s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+----
+#sample 45 30049.4 22966: 2.14 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28182434.67ms elapsed=30065.37s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at core.DTNHost.getConnections(DTNHost.java:179)
+	at routing.ActiveRouter.getConnections(ActiveRouter.java:171)
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:364)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30065.32s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+----
+#sample 46 30049.4 22966: 2.14 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28186379.00ms elapsed=30069.48s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:293)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30069.43s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 47 30049.4 22966: 2.14 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28190322.52ms elapsed=30073.60s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:370)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30073.56s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+----
+#sample 48 30049.4 22966: 2.14 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28194267.15ms elapsed=30077.73s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.MessageRouter.messageTransferred(MessageRouter.java:384)
+	at routing.ActiveRouter.messageTransferred(ActiveRouter.java:147)
+	at core.DTNHost.messageTransferred(DTNHost.java:476)
+	at core.Connection.finalizeTransfer(Connection.java:139)
+	at routing.ActiveRouter.update(ActiveRouter.java:599)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:266)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30077.68s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+----
+#sample 49 30049.4 22966: 2.14 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28198213.61ms elapsed=30081.86s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.valuesToArray(java.base@21.0.4/HashMap.java:980)
+	at java.util.HashMap$Values.toArray(java.base@21.0.4/HashMap.java:1058)
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:117)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30081.81s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 50 30049.4 22966: 2.14 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28202158.10ms elapsed=30085.98s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30085.93s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 51 30049.4 22966: 2.14 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28206103.10ms elapsed=30090.11s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30090.06s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 52 30049.4 22966: 2.14 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28210045.77ms elapsed=30094.23s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:370)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30094.19s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+----
+#sample 53 30049.4 22966: 2.14 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28214003.58ms elapsed=30098.36s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.valuesToArray(java.base@21.0.4/HashMap.java:980)
+	at java.util.HashMap$Values.toArray(java.base@21.0.4/HashMap.java:1058)
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:117)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30098.31s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 54 30049.4 22966: 2.14 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28218011.23ms elapsed=30102.49s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.valuesToArray(java.base@21.0.4/HashMap.java:980)
+	at java.util.HashMap$Values.toArray(java.base@21.0.4/HashMap.java:1058)
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:117)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30102.44s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 55 30049.4 22966: 2.14 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28222019.97ms elapsed=30106.61s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30106.56s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 56 30049.4 22966: 2.14 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28226022.63ms elapsed=30110.73s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at core.DTNHost.getConnections(DTNHost.java:179)
+	at routing.ActiveRouter.getConnections(ActiveRouter.java:171)
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:364)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30110.69s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+----
+#sample 57 30109.4 23070: 1.74 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28230023.11ms elapsed=30114.86s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.valuesToArray(java.base@21.0.4/HashMap.java:980)
+	at java.util.HashMap$Values.toArray(java.base@21.0.4/HashMap.java:1058)
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:117)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30114.81s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 58 30109.4 23070: 1.74 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28234023.11ms elapsed=30118.99s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30118.94s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 59 30109.4 23070: 1.74 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28238019.42ms elapsed=30123.11s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.valuesToArray(java.base@21.0.4/HashMap.java:980)
+	at java.util.HashMap$Values.toArray(java.base@21.0.4/HashMap.java:1058)
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:117)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30123.07s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 60 30109.4 23070: 1.74 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28242002.98ms elapsed=30127.24s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:370)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30127.19s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+----
+#sample 61 30109.4 23070: 1.74 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28245999.58ms elapsed=30131.37s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.MessageRouter.getFreeBufferSize(MessageRouter.java:273)
+	at routing.ProphetRouterFuzzy.getResources(ProphetRouterFuzzy.java:241)
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:283)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30131.32s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+----
+#sample 62 30109.4 23070: 1.74 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28249995.97ms elapsed=30135.50s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30135.45s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 63 30109.4 23070: 1.74 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28253998.60ms elapsed=30139.63s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at core.Message.copyFrom(Message.java:270)
+	at core.Message.replicate(Message.java:341)
+	at core.CBRConnection.startTransfer(CBRConnection.java:52)
+	at routing.ActiveRouter.startTransfer(ActiveRouter.java:194)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:120)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+----
+#sample 64 30109.4 23070: 1.74 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28258001.54ms elapsed=30143.76s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:311)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30143.71s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 65 30109.4 23070: 1.74 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28261987.39ms elapsed=30147.89s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.valuesToArray(java.base@21.0.4/HashMap.java:980)
+	at java.util.HashMap$Values.toArray(java.base@21.0.4/HashMap.java:1058)
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:117)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30147.84s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 66 30109.4 23070: 1.74 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28266014.14ms elapsed=30152.02s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30151.98s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 67 30109.4 23070: 1.74 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28270028.19ms elapsed=30156.15s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30156.11s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 68 30109.4 23070: 1.74 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28274041.06ms elapsed=30160.28s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30160.24s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 69 30109.4 23070: 1.74 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28278060.57ms elapsed=30164.41s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.getNode(java.base@21.0.4/HashMap.java:587)
+	at java.util.HashMap.containsKey(java.base@21.0.4/HashMap.java:602)
+	at routing.MessageRouter.hasMessage(MessageRouter.java:201)
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:300)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30164.37s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+----
+#sample 70 30109.4 23070: 1.74 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28282075.72ms elapsed=30168.54s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.valuesToArray(java.base@21.0.4/HashMap.java:980)
+	at java.util.HashMap$Values.toArray(java.base@21.0.4/HashMap.java:1058)
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:117)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30168.49s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 71 30169.4 23137: 1.12 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28286097.66ms elapsed=30172.67s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:311)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30172.62s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 72 30169.4 23137: 1.12 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28290121.33ms elapsed=30176.81s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.valuesToArray(java.base@21.0.4/HashMap.java:980)
+	at java.util.HashMap$Values.toArray(java.base@21.0.4/HashMap.java:1058)
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:117)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30176.76s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 73 30169.4 23137: 1.12 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28294008.53ms elapsed=30180.94s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at interfaces.SimpleBroadcastInterface.update(SimpleBroadcastInterface.java:93)
+	at core.DTNHost.update(DTNHost.java:338)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30180.89s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+"Finalizer" #5 [31235] daemon prio=8 os_prio=31 cpu=0.07ms elapsed=30180.89s tid=0x0000000105570e40 nid=31235 in Object.wait()  [0x000000016bc2a000]
+----
+#sample 74 30169.4 23137: 1.12 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28298006.12ms elapsed=30185.06s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at interfaces.SimpleBroadcastInterface.update(SimpleBroadcastInterface.java:93)
+	at core.DTNHost.update(DTNHost.java:338)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30185.02s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+"Finalizer" #5 [31235] daemon prio=8 os_prio=31 cpu=0.07ms elapsed=30185.02s tid=0x0000000105570e40 nid=31235 in Object.wait()  [0x000000016bc2a000]
+----
+#sample 75 30169.4 23137: 1.12 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28302001.58ms elapsed=30189.19s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at interfaces.SimpleBroadcastInterface.connect(SimpleBroadcastInterface.java:48)
+	at interfaces.SimpleBroadcastInterface.update(SimpleBroadcastInterface.java:93)
+	at core.DTNHost.update(DTNHost.java:338)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30189.14s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 76 30169.4 23137: 1.12 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28305982.00ms elapsed=30193.31s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30193.27s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 77 30169.4 23137: 1.12 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28309960.00ms elapsed=30197.44s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.getNode(java.base@21.0.4/HashMap.java:587)
+	at java.util.HashMap.containsKey(java.base@21.0.4/HashMap.java:602)
+	at routing.MessageRouter.hasMessage(MessageRouter.java:201)
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:300)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30197.39s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+----
+#sample 78 30169.4 23137: 1.12 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28313955.34ms elapsed=30201.57s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30201.52s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 79 30169.4 23137: 1.12 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28317951.11ms elapsed=30205.69s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at interfaces.SimpleBroadcastInterface.update(SimpleBroadcastInterface.java:93)
+	at core.DTNHost.update(DTNHost.java:338)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30205.65s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+"Finalizer" #5 [31235] daemon prio=8 os_prio=31 cpu=0.07ms elapsed=30205.65s tid=0x0000000105570e40 nid=31235 in Object.wait()  [0x000000016bc2a000]
+----
+#sample 80 30169.4 23137: 1.12 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28321987.65ms elapsed=30209.83s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30209.78s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 81 30169.4 23137: 1.12 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28326018.27ms elapsed=30213.96s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:311)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30213.91s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 82 30169.4 23137: 1.12 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28330049.41ms elapsed=30218.09s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ActiveRouter.checkReceiving(ActiveRouter.java:236)
+	at routing.ActiveRouter.receiveMessage(ActiveRouter.java:136)
+	at core.DTNHost.receiveMessage(DTNHost.java:451)
+	at core.CBRConnection.startTransfer(CBRConnection.java:53)
+	at routing.ActiveRouter.startTransfer(ActiveRouter.java:194)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:120)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+----
+#sample 83 30169.4 23137: 1.12 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28334085.25ms elapsed=30222.22s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:370)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30222.17s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+----
+#sample 84 30169.4 23137: 1.12 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28338100.91ms elapsed=30226.35s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30226.30s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 85 30169.4 23137: 1.12 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28342131.59ms elapsed=30230.48s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.getRelayFitness(ProphetRouterFuzzy.java:219)
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:306)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30230.43s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+----
+#sample 86 30229.4 23198: 1.01 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28346148.73ms elapsed=30234.60s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:311)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30234.56s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 87 30229.4 23198: 1.01 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28350181.84ms elapsed=30238.73s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30238.69s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 88 30229.4 23198: 1.01 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28354195.15ms elapsed=30242.86s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at core.Message.copyFrom(Message.java:270)
+	at core.Message.replicate(Message.java:341)
+	at core.CBRConnection.startTransfer(CBRConnection.java:52)
+	at routing.ActiveRouter.startTransfer(ActiveRouter.java:194)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:120)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:162)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+----
+#sample 89 30229.4 23198: 1.01 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28358209.57ms elapsed=30246.98s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at core.Message.copyFrom(Message.java:270)
+	at core.Message.replicate(Message.java:341)
+	at core.CBRConnection.startTransfer(CBRConnection.java:52)
+	at routing.ActiveRouter.startTransfer(ActiveRouter.java:194)
+	at routing.ActiveRouter.tryMessagesForConnected(ActiveRouter.java:392)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+----
+#sample 90 30229.4 23198: 1.01 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28362210.29ms elapsed=30251.11s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:370)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30251.07s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+----
+#sample 91 30229.4 23198: 1.01 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28366220.10ms elapsed=30255.24s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30255.19s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 92 30229.4 23198: 1.01 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28370235.78ms elapsed=30259.37s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at core.DTNHost.getConnections(DTNHost.java:179)
+	at routing.ActiveRouter.getConnections(ActiveRouter.java:171)
+	at routing.ActiveRouter.isTransferring(ActiveRouter.java:536)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:109)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30259.32s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 93 30229.4 23198: 1.01 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28374230.52ms elapsed=30263.50s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:311)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30263.45s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 94 30229.4 23198: 1.01 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28378222.18ms elapsed=30267.62s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:370)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30267.57s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+----
+#sample 95 30229.4 23198: 1.01 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28382244.32ms elapsed=30271.74s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at core.Message.copyFrom(Message.java:270)
+	at core.Message.replicate(Message.java:341)
+	at core.CBRConnection.startTransfer(CBRConnection.java:52)
+	at routing.ActiveRouter.startTransfer(ActiveRouter.java:194)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:120)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+----
+#sample 96 30229.4 23198: 1.01 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28386272.05ms elapsed=30275.87s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at core.DTNHost.getConnections(DTNHost.java:179)
+	at routing.ActiveRouter.getConnections(ActiveRouter.java:171)
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:364)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30275.83s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+----
+#sample 97 30229.4 23198: 1.01 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28390283.95ms elapsed=30280.01s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.valuesToArray(java.base@21.0.4/HashMap.java:980)
+	at java.util.HashMap$Values.toArray(java.base@21.0.4/HashMap.java:1058)
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:117)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30279.96s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 98 30229.4 23198: 1.01 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28394298.25ms elapsed=30284.13s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at core.DTNHost.getConnections(DTNHost.java:179)
+	at routing.ActiveRouter.getConnections(ActiveRouter.java:171)
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:364)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30284.09s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+----
+#sample 99 30229.4 23198: 1.01 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28398312.16ms elapsed=30288.26s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at core.DTNHost.getConnections(DTNHost.java:179)
+	at routing.ActiveRouter.getConnections(ActiveRouter.java:171)
+	at routing.ActiveRouter.isTransferring(ActiveRouter.java:536)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:109)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30288.21s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 100 30289.5 23262: 1.07 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28402327.47ms elapsed=30292.39s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at core.DTNHost.getConnections(DTNHost.java:179)
+	at routing.ActiveRouter.getConnections(ActiveRouter.java:171)
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:364)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30292.34s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+----
+#sample 101 30289.5 23262: 1.07 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28406339.29ms elapsed=30296.51s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at interfaces.SimpleBroadcastInterface.connect(SimpleBroadcastInterface.java:48)
+	at interfaces.SimpleBroadcastInterface.update(SimpleBroadcastInterface.java:93)
+	at core.DTNHost.update(DTNHost.java:338)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30296.47s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 102 30289.5 23262: 1.07 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28410335.39ms elapsed=30300.64s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.getRelayFitness(ProphetRouterFuzzy.java:219)
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:306)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30300.59s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+----
+#sample 103 30289.5 23262: 1.07 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28414341.49ms elapsed=30304.76s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.ageDeliveryPreds(ProphetRouterFuzzy.java:205)
+	at routing.ProphetRouterFuzzy.getPredFor(ProphetRouterFuzzy.java:170)
+	at routing.ProphetRouterFuzzy.getRelayFitness(ProphetRouterFuzzy.java:219)
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:306)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30304.72s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+----
+#sample 104 30289.5 23262: 1.07 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28418335.93ms elapsed=30308.89s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at core.DTNHost.getConnections(DTNHost.java:179)
+	at routing.ActiveRouter.getConnections(ActiveRouter.java:171)
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:364)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30308.85s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+----
+#sample 105 30289.5 23262: 1.07 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28422332.08ms elapsed=30313.02s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at core.DTNHost.getConnections(DTNHost.java:179)
+	at routing.ActiveRouter.getConnections(ActiveRouter.java:171)
+	at routing.ActiveRouter.isTransferring(ActiveRouter.java:536)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:109)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30312.97s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 106 30289.5 23262: 1.07 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28426340.93ms elapsed=30317.15s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:370)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30317.10s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+----
+#sample 107 30289.5 23262: 1.07 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28430350.68ms elapsed=30321.27s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30321.22s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 108 30289.5 23262: 1.07 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28434390.39ms elapsed=30325.40s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at core.DTNHost.getConnections(DTNHost.java:179)
+	at routing.ActiveRouter.getConnections(ActiveRouter.java:171)
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:364)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30325.35s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+----
+#sample 109 30289.5 23262: 1.07 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28438443.58ms elapsed=30329.53s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at core.DTNHost.getConnections(DTNHost.java:179)
+	at routing.ActiveRouter.getConnections(ActiveRouter.java:171)
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:364)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30329.49s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+----
+#sample 110 30289.5 23262: 1.07 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28442491.28ms elapsed=30333.66s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30333.61s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 111 30289.5 23262: 1.07 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28446548.69ms elapsed=30337.80s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:293)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30337.75s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 112 30289.5 23262: 1.07 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28450589.29ms elapsed=30341.94s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.valuesToArray(java.base@21.0.4/HashMap.java:980)
+	at java.util.HashMap$Values.toArray(java.base@21.0.4/HashMap.java:1058)
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:117)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30341.89s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 113 30289.5 23262: 1.07 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28454644.37ms elapsed=30346.07s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30346.02s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 114 30289.5 23262: 1.07 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28458700.18ms elapsed=30350.21s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:311)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30350.16s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 115 30349.5 23317: 0.92 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28462752.96ms elapsed=30354.34s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at interfaces.SimpleBroadcastInterface.connect(SimpleBroadcastInterface.java:48)
+	at interfaces.SimpleBroadcastInterface.update(SimpleBroadcastInterface.java:93)
+	at core.DTNHost.update(DTNHost.java:338)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30354.29s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 116 30349.5 23317: 0.92 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28466787.49ms elapsed=30358.47s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.valuesToArray(java.base@21.0.4/HashMap.java:980)
+	at java.util.HashMap$Values.toArray(java.base@21.0.4/HashMap.java:1058)
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:117)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30358.42s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 117 30349.5 23317: 0.92 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28470840.78ms elapsed=30362.60s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:370)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30362.56s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+----
+#sample 118 30349.5 23317: 0.92 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28474895.27ms elapsed=30366.74s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:311)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30366.70s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 119 30349.5 23317: 0.92 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28478932.61ms elapsed=30370.88s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.valuesToArray(java.base@21.0.4/HashMap.java:980)
+	at java.util.HashMap$Values.toArray(java.base@21.0.4/HashMap.java:1058)
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:117)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30370.83s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 120 30349.5 23317: 0.92 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28482875.59ms elapsed=30375.02s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30374.97s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 121 30349.5 23317: 0.92 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28486913.72ms elapsed=30379.15s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:311)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30379.10s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 122 30349.5 23317: 0.92 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28490950.10ms elapsed=30383.29s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at core.Message.copyFrom(Message.java:270)
+	at core.Message.replicate(Message.java:341)
+	at core.CBRConnection.startTransfer(CBRConnection.java:52)
+	at routing.ActiveRouter.startTransfer(ActiveRouter.java:194)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:120)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+----
+#sample 123 30349.5 23317: 0.92 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28494987.78ms elapsed=30387.42s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.valuesToArray(java.base@21.0.4/HashMap.java:980)
+	at java.util.HashMap$Values.toArray(java.base@21.0.4/HashMap.java:1058)
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:117)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30387.38s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 124 30349.5 23317: 0.92 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28499022.62ms elapsed=30391.56s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at core.Message.copyFrom(Message.java:270)
+	at core.Message.replicate(Message.java:341)
+	at core.CBRConnection.startTransfer(CBRConnection.java:52)
+	at routing.ActiveRouter.startTransfer(ActiveRouter.java:194)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:120)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+----
+#sample 125 30349.5 23317: 0.92 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28503057.70ms elapsed=30395.69s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.valuesToArray(java.base@21.0.4/HashMap.java:980)
+	at java.util.HashMap$Values.toArray(java.base@21.0.4/HashMap.java:1058)
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:117)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30395.64s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 126 30349.5 23317: 0.92 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28507091.55ms elapsed=30399.83s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.valuesToArray(java.base@21.0.4/HashMap.java:980)
+	at java.util.HashMap$Values.toArray(java.base@21.0.4/HashMap.java:1058)
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:117)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30399.78s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 127 30349.5 23317: 0.92 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28511140.94ms elapsed=30403.96s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:370)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30403.91s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+----
+#sample 128 30349.5 23317: 0.92 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28515192.90ms elapsed=30408.10s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at core.DTNHost.getConnections(DTNHost.java:179)
+	at routing.ActiveRouter.getConnections(ActiveRouter.java:171)
+	at routing.ActiveRouter.isTransferring(ActiveRouter.java:536)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:109)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30408.05s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 129 30409.6 23363: 0.77 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28519252.71ms elapsed=30412.22s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at core.Message.copyFrom(Message.java:270)
+	at core.Message.replicate(Message.java:341)
+	at core.CBRConnection.startTransfer(CBRConnection.java:52)
+	at routing.ActiveRouter.startTransfer(ActiveRouter.java:194)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:120)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+----
+#sample 130 30409.6 23363: 0.77 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28523299.83ms elapsed=30416.35s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at core.Message.copyFrom(Message.java:270)
+	at core.Message.replicate(Message.java:341)
+	at core.CBRConnection.startTransfer(CBRConnection.java:52)
+	at routing.ActiveRouter.startTransfer(ActiveRouter.java:194)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:120)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+----
+#sample 131 30409.6 23363: 0.77 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28527370.73ms elapsed=30420.49s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ActiveRouter.checkReceiving(ActiveRouter.java:236)
+	at routing.ActiveRouter.receiveMessage(ActiveRouter.java:136)
+	at core.DTNHost.receiveMessage(DTNHost.java:451)
+	at core.CBRConnection.startTransfer(CBRConnection.java:53)
+	at routing.ActiveRouter.startTransfer(ActiveRouter.java:194)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:120)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+----
+#sample 132 30409.6 23363: 0.77 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28531422.73ms elapsed=30424.62s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.valuesToArray(java.base@21.0.4/HashMap.java:980)
+	at java.util.HashMap$Values.toArray(java.base@21.0.4/HashMap.java:1058)
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:117)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30424.57s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 133 30409.6 23363: 0.77 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28535472.24ms elapsed=30428.74s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30428.70s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 134 30409.6 23363: 0.77 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28539517.02ms elapsed=30432.87s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.getRelayFitness(ProphetRouterFuzzy.java:219)
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:306)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30432.82s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+----
+#sample 135 30409.6 23363: 0.77 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28543567.30ms elapsed=30437.00s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:162)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30436.95s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 136 30409.6 23363: 0.77 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28547635.94ms elapsed=30441.14s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30441.09s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 137 30409.6 23363: 0.77 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28551691.44ms elapsed=30445.27s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30445.22s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 138 30409.6 23363: 0.77 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28555758.07ms elapsed=30449.42s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30449.37s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 139 30409.6 23363: 0.77 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28559812.36ms elapsed=30453.55s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30453.50s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 140 30409.6 23363: 0.77 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28563865.40ms elapsed=30457.68s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:311)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30457.64s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 141 30409.6 23363: 0.77 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28567910.91ms elapsed=30461.81s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:370)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30461.77s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+----
+#sample 142 30409.6 23363: 0.77 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28571954.26ms elapsed=30465.94s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.valuesToArray(java.base@21.0.4/HashMap.java:980)
+	at java.util.HashMap$Values.toArray(java.base@21.0.4/HashMap.java:1058)
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:117)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30465.89s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 143 30409.6 23363: 0.77 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28576006.65ms elapsed=30470.07s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at core.Message.copyFrom(Message.java:270)
+	at core.Message.replicate(Message.java:341)
+	at core.CBRConnection.startTransfer(CBRConnection.java:52)
+	at routing.ActiveRouter.startTransfer(ActiveRouter.java:194)
+	at routing.ActiveRouter.tryMessagesForConnected(ActiveRouter.java:392)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+----
+#sample 144 30469.6 23398: 0.58 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28580061.00ms elapsed=30474.21s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30474.16s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 145 30469.6 23398: 0.58 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28584099.44ms elapsed=30478.34s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.getRelayFitness(ProphetRouterFuzzy.java:219)
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:306)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30478.29s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+----
+#sample 146 30469.6 23398: 0.58 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28588144.49ms elapsed=30482.47s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:311)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30482.42s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 147 30469.6 23398: 0.58 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28592197.23ms elapsed=30486.60s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at core.DTNHost.getConnections(DTNHost.java:179)
+	at routing.ActiveRouter.getConnections(ActiveRouter.java:171)
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:364)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:162)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30486.55s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+----
+#sample 148 30469.6 23398: 0.58 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28596252.66ms elapsed=30490.74s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.valuesToArray(java.base@21.0.4/HashMap.java:980)
+	at java.util.HashMap$Values.toArray(java.base@21.0.4/HashMap.java:1058)
+	at java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+	at routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:117)
+	at core.DTNHost.requestDeliverableMessages(DTNHost.java:467)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:493)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30490.69s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+----
+#sample 149 30469.6 23398: 0.58 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28600292.53ms elapsed=30494.87s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:273)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30494.82s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+
+----
+#sample 150 30469.6 23398: 0.58 1/s
+"main" #1 [4099] prio=5 os_prio=31 cpu=28604336.37ms elapsed=30498.99s tid=0x00000001055575f0 nid=4099 runnable  [0x000000016b2e2000]
+   java.lang.Thread.State: RUNNABLE
+	at routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:370)
+	at routing.ActiveRouter.exchangeDeliverableMessages(ActiveRouter.java:485)
+	at routing.ProphetRouterFuzzy.update(ProphetRouterFuzzy.java:270)
+	at core.DTNHost.update(DTNHost.java:341)
+	at core.World.updateHosts(World.java:200)
+	at core.World.update(World.java:169)
+	at ui.DTNSimTextUI.runSim(DTNSimTextUI.java:29)
+	at ui.DTNSimUI.start(DTNSimUI.java:77)
+	at core.DTNSim.main(DTNSim.java:85)
+
+"Reference Handler" #4 [31747] daemon prio=10 os_prio=31 cpu=0.55ms elapsed=30498.95s tid=0x0000000105570140 nid=31747 waiting on condition  [0x000000016ba1e000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.4/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.4/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.4/Reference.java:208)
+----

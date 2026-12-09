@@ -1,0 +1,4 @@
+Group.router = ProphetV2Router
+MovementModel.rngSeed = 1
+Scenario.name = festival_ProphetV2Router_seed1
+Report.reportDir = experiments/results/festival/ProphetV2Router/seed1/

@@ -1,0 +1,98 @@
+#
+# 災害避難シナリオ: 発災後、周辺の住宅地から京都産業大学(総合体育館を中心とする避難所)へ歩いて集まる
+#                  (群集シミュレータ JuPedSim の軌跡を再生)
+#
+# 人の動き   : crowd/evac_crowd.py が作る軌跡 (crowd/out/evac_trace_seed<k>.txt)
+# メッセージ : 避難所の情報共有 (crowd/out/evac_events_seed<k>.txt。軌跡と同時に生成される外部イベント)
+#                R = 経路・避難所の様子 (着いた人 -> まだ着いていない人)   S = 避難所内の安否・情報共有
+#
+# 使い方 (いつもの形):
+#   1) 軌跡を作る:  crowd/.venv/bin/python crowd/evac_crowd.py --seed 1      (crowd/out/ に出力)
+#   2) ONE を回す:  java -Djava.util.Arrays.useLegacyMergeSort=true -cp "lib/*:." core.DTNSim -b 3 \
+#                        default_settings_Evac.txt crowd/out/evac_settings_seed1.txt
+#      -b 3 は Group.router の3手法を順に1回ずつ(-b 1 なら最初の ProphetV2Router だけ)。
+#      evac_settings_seed1.txt が、シード・ノード数・世界の大きさ・軌跡/イベントのファイルを上書きする。
+#   (experiments/run_evac.sh は、これを手法 x シードで並列に回すためのもの)
+# 下の Group1.nrofHosts / worldSize / ExternalMovement.file / Events1.filePath は、上書きが無いときの既定値。
+#
+# 時間軸 [秒]: t=0 が発災。シミュレーション終了は6時間後 (21600)。
+#   避難開始は 4分〜2時間後に集中 / 配給は 9000秒(2.5時間後)と 16200秒(4.5時間後)
+#
+# 電池の設定は Sanga と同じ(0.07 / 0.07 / 0.35)。6時間のスキャンだけで 0.07 x 21600 = 1512 (満充電5000の約30%)。
+# 発災時の電池残量は、平常時と同じ 2000〜5000 の一様分布とした(仮定)。電池が厳しい場合は感度分析で振る。
+#
+## Scenario settings
+Scenario.name = Evac_%%Group.router%%_seed%%MovementModel.rngSeed%%
+Scenario.simulateConnections = true
+Scenario.updateInterval = 0.5
+Scenario.endTime = 21600
+
+## Interface settings (スマホのBluetooth)
+btInterface.type = SimpleBroadcastInterface
+btInterface.transmitSpeed = 250k
+btInterface.transmitRange = 10
+
+## Router settings (比較する3手法。使うのは Group.router で指定した1つだけ)
+ProphetV2Router.secondsInTimeUnit = 30
+ProphetV2Router.beta = 0.25
+
+ProphetRouterFuzzy.secondsInTimeUnit = 30
+ProphetRouterFuzzy.beta = 0.25
+ProphetRouterFuzzy.weightBattery = 0.5
+ProphetRouterFuzzy.weightPred = 0.5
+
+E_ProphetRouter.secondsInTimeUnit = 30
+E_ProphetRouter.beta = 0.25
+E_ProphetRouter.threshold = 0.2
+E_ProphetRouter.battery_level_threshold = 1000
+E_ProphetRouter.transmissionFactor = 1
+
+## Common Group settings
+# 配列の3手法。-b 3 で順に実行、-b 1 だと先頭だけ
+Group.router = [ProphetV2Router; E_ProphetRouter; ProphetRouterFuzzy]
+Group.nrofInterfaces = 1
+Group.interface1 = btInterface
+Group.bufferSize = 5M
+# msgTtl は分単位。経路・避難所の情報は古くなると価値が下がるので60分
+# (ONE は発信ノードのグループの TTL を使うので、R と S は同じ TTL になる)
+Group.msgTtl = 60
+# --- エネルギー(電池) --- (理由は上のコメント)
+Group.initialEnergy = 2000, 5000
+Group.scanEnergy = 0.07
+Group.scanResponseEnergy = 0.07
+Group.transmitEnergy = 0.35
+
+Scenario.nrofHostGroups = 1
+
+# Group1: 避難者のうちアプリ(Bluetooth)を使う人 = ONEのノード。軌跡ファイルの 0..N-1 番
+Group1.groupID = ev
+Group1.nrofHosts = 300
+Group1.movementModel = ExternalMovement
+
+ExternalMovement.file = crowd/out/evac_trace_seed1.txt
+ExternalMovement.nrofPreload = 20
+
+## Message creation: 避難所の情報共有 (外部イベントファイル)
+Events.nrof = 1
+Events1.class = ExternalEventsQueue
+Events1.filePath = crowd/out/evac_events_seed1.txt
+
+## Movement & World settings
+MovementModel.rngSeed = 1
+MovementModel.worldSize = 2600, 2600
+MovementModel.warmup = 0
+
+## Optimization settings
+Optimization.cellSizeMult = 5
+Optimization.randomizeUpdateOrder = true
+
+## Reports
+# DeliveredMessagesReport(到達したメッセージごとの時刻・遅延) と CreatedMessagesReport(作成時刻)
+# から、メッセージの種類(R/S)・時間帯ごとの配送率を後で集計できる。
+Report.nrofReports = 4
+Report.reportDir = reports/
+Report.report1 = MessageStatsReport
+Report.report2 = EnergyLevelReport
+Report.report3 = DeliveredMessagesReport
+Report.report4 = CreatedMessagesReport
+Report.granularity = 600

@@ -1,0 +1,2 @@
+# ACK(配送済み表による消去)を外した E-PRoPHET。電池・バッファ閾値とエネルギー割引は残す。
+E_ProphetRouter.ackEnabled = false

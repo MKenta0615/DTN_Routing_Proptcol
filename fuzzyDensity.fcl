@@ -1,0 +1,56 @@
+
+FUNCTION_BLOCK fuzzyDensity
+
+// 2段目のファジィ: 「中継適合度の差」と「周囲の混雑度」から、複製を渡すかを決める。
+// 1段目(fuzzyEnergy.fcl)が相手と自分の適合度を出し、その差を gap として入れる。
+// 混雑した場所では、適合度の差が大きいときだけ転送し、小さい差では転送を控える。
+
+VAR_INPUT
+	gap : REAL;		// (相手の適合度 - 自分の適合度) / GAP_SCALE を 0..1 に切り詰めた値
+	density : REAL;		// 周囲のノード数 / maxNeighbors を 0..1 に切り詰めた値
+END_VAR
+
+VAR_OUTPUT
+	forward : REAL;		// 0.5 を超えたら転送
+END_VAR
+
+FUZZIFY gap
+	TERM glow := (0, 1) (0.2, 1) (0.5, 0) ;
+	TERM gmedium := (0.2, 0) (0.5, 1) (0.8, 0) ;
+	TERM ghigh := (0.5, 0) (0.8, 1) (1, 1) ;
+END_FUZZIFY
+
+FUZZIFY density
+	TERM dlow := (0, 1) (0.2, 1) (0.5, 0) ;
+	TERM dmedium := (0.2, 0) (0.5, 1) (0.8, 0) ;
+	TERM dhigh := (0.5, 0) (0.8, 1) (1, 1) ;
+END_FUZZIFY
+
+DEFUZZIFY forward
+	TERM suppress := (0, 1) (0.5, 0) ;
+	TERM pass := (0.5, 0) (1, 1) ;
+	METHOD : COA;
+	DEFAULT := 0;
+	RANGE := (0.0 .. 1.0) ;
+END_DEFUZZIFY
+
+RULEBLOCK no1
+	AND : MIN;
+	ACT : MIN;
+	ACCU : MAX;
+
+	// 差が小さい: 空いた場所でだけ転送(出会いが少ないので機会を逃さない)
+	RULE 1 : IF gap IS glow AND density IS dlow    THEN forward IS pass;
+	RULE 2 : IF gap IS glow AND density IS dmedium THEN forward IS suppress;
+	RULE 3 : IF gap IS glow AND density IS dhigh   THEN forward IS suppress;
+
+	// 差が中くらい: 混雑が高いと控える
+	RULE 4 : IF gap IS gmedium AND density IS dlow    THEN forward IS pass;
+	RULE 5 : IF gap IS gmedium AND density IS dmedium THEN forward IS pass;
+	RULE 6 : IF gap IS gmedium AND density IS dhigh   THEN forward IS suppress;
+
+	// 差が大きい: 混雑していても転送
+	RULE 7 : IF gap IS ghigh THEN forward IS pass;
+END_RULEBLOCK
+
+END_FUNCTION_BLOCK

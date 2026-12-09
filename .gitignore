@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.DS_Store
+~$*
+*.class
+experiments/.build/
+experiments/.build_festival/

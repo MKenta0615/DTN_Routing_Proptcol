@@ -1,0 +1,7 @@
+jobs: 3  (routers: ProphetRouterFuzzy ProphetV2Router E_ProphetRouter / seeds: 1 / parallel: 3)
+start festival_ProphetV2Router_seed1
+start festival_ProphetRouterFuzzy_seed1
+start festival_E_ProphetRouter_seed1
+end   festival_E_ProphetRouter_seed1 (exit 0)
+end   festival_ProphetV2Router_seed1 (exit 0)
+end   festival_ProphetRouterFuzzy_seed1 (exit 0)

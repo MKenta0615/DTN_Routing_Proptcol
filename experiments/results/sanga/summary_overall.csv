@@ -1,0 +1,4 @@
+router,seed,delivery_prob,overhead_ratio,latency_avg,hopcount_avg,dropped,aborted
+E_ProphetRouter,1,0.4847,170.8009,496.5766,3.6698,45694.0,691.0
+ProphetRouterFuzzy,1,0.2619,4070.4503,543.9211,6.9825,1392377.0,6531.0
+ProphetV2Router,1,0.376,2238.389,238.3086,5.4847,1100098.0,4163.0

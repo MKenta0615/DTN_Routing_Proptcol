@@ -1,0 +1,4 @@
+seeds: 1 / routers: E_ProphetRouter / 避難者 2000人 x 普及率 0.15 / R宛先 3人 S宛先 2人 / tag: evac_noack
+skip gen seed=1 (done)
+start evac_noack_E_ProphetRouter_seed1
+end   evac_noack_E_ProphetRouter_seed1

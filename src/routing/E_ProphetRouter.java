@@ -2,6 +2,34 @@
  * Copyright 2010 Aalto University, ComNet
  *Edited by Sibusiso Shabalala (to make it Energy Efficient Routing Protocol) 
  * Released under GPLv3. See LICENSE.txt for details. 
+ *
+ * [Fix, 2026-07] The static initializer was reading the setting key
+ * "E_ProphetRouter.transFactor" into battery_level_threshold instead of
+ * "E_ProphetRouter.battery_level_threshold". This meant the intended
+ * battery_level_threshold value from the settings file (e.g. 600) was
+ * never actually used; the field silently held whatever transFactor was
+ * set to instead. Corrected below so battery_level_threshold reads its
+ * own setting key.
+ *
+ * [Fix/Extension, 2026-09, based on NotebookLM report "The ONEシミュレータに
+ * おけるPRoPHETプロトコルおよびその進化系...の理論的・構造的解析レポート", §4]
+ * Two deviations from the EA-PRoPHET design described in the report were
+ * found and fixed:
+ *  1. "threshold" and "transFactor" were read from settings but never
+ *     referenced anywhere else in the class (dead code) — EA-PRoPHET is
+ *     supposed to gate forwarding on BOTH residual energy AND available
+ *     buffer space, but only the energy check existed. "threshold" is now
+ *     used as the minimum acceptable free-buffer ratio on the candidate
+ *     relay, mirroring the existing battery_level_threshold check.
+ *  2. The report also calls for "reducing the encounter weighting based on
+ *     the neighbour's energy depletion rate" so popular/relay-heavy nodes
+ *     are not driven to early battery death. The source material does not
+ *     give an exact formula for this, so computeEnergyDamping() below is
+ *     our own tunable implementation built on the previously-unused
+ *     transmissionFactor setting: it tracks each neighbour's energy across
+ *     encounters and damps its delivery predictability in proportion to how
+ *     fast that energy is dropping. Setting transmissionFactor = 0 disables
+ *     this and restores the original, undamped GRTR comparison.
  */
 package routing;
 
@@ -38,6 +66,14 @@ public class E_ProphetRouter extends ActiveRouter {
 	private static double battery_level_threshold; // Minimum battery power
 	private static int transFactor; //transmission factor
 	/**
+	 * [Ablation, 2026-11] false にすると ACK 表(delivered)による消去を一切行わない。
+	 * 設定 E_ProphetRouter.ackEnabled (既定 true = 従来どおり)。
+	 * 消去の対象は (1) 受け取り側が転送済み/配送済みの鍵を持つメッセージの削除、
+	 * (2) 宛先が返す ACK メッセージ(size -1)の生成。電池・バッファの閾値と
+	 * 送信側のエネルギー割引は、この設定に関係なく有効のまま。
+	 */
+	private static boolean ackEnabled = true;
+	/**
 	* delivery predictability initialization constant
 	*/
 	
@@ -70,9 +106,15 @@ public class E_ProphetRouter extends ActiveRouter {
 	private Map<DTNHost, Double> preds;
 	/** last delivery predictability update (sim)time */
 	private double lastAgeUpdate;
-	
-	
-	
+	/**
+	 * Last known {energy, simTime} sample for each encountered neighbour,
+	 * used by {@link #computeEnergyDamping(DTNHost, double)} to estimate
+	 * how fast that neighbour's residual energy is dropping.
+	 */
+	private Map<DTNHost, double[]> energyHistory;
+
+
+
 	/**
 	* Constructor. Creates a new message router based on the settings in the
 	* given Settings object.
@@ -82,9 +124,12 @@ public class E_ProphetRouter extends ActiveRouter {
 	static {
 	Settings s = new Settings();
 	threshold = s.getDouble("E_ProphetRouter.threshold");
-	battery_level_threshold = s.getInt("E_ProphetRouter.transFactor");
+	battery_level_threshold = s.getInt("E_ProphetRouter.battery_level_threshold");
 	transFactor = s.getInt("E_ProphetRouter.transmissionFactor");
-	
+	if (s.contains("E_ProphetRouter.ackEnabled")) {
+		ackEnabled = s.getBoolean("E_ProphetRouter.ackEnabled");
+	}
+
 	}
 
 	
@@ -105,6 +150,7 @@ public class E_ProphetRouter extends ActiveRouter {
 		}
 
 		initPreds();
+		initEnergyHistory();
 	}
 
 	/**
@@ -117,8 +163,9 @@ public class E_ProphetRouter extends ActiveRouter {
 		this.beta = r.beta;
 		initPreds();
 		initDelivered();
+		initEnergyHistory();
 	}
-	
+
 	/**
 	 * Initializes predictability hash
 	 */
@@ -131,6 +178,15 @@ public class E_ProphetRouter extends ActiveRouter {
 	*/
 	private void initDelivered() {
 	this.delivered = new HashMap<>(200);
+	}
+
+	/**
+	 * Initializes the per-neighbour energy history used for the EA-PRoPHET
+	 * energy-depletion-rate damping (see the class-level [Fix/Extension,
+	 * 2026-09] note).
+	 */
+	private void initEnergyHistory() {
+		this.energyHistory = new HashMap<DTNHost, double[]>();
 	}
 	
 	@Override
@@ -259,38 +315,55 @@ public class E_ProphetRouter extends ActiveRouter {
 		for (Connection con : getConnections()) {
 			DTNHost other = con.getOtherNode(getHost());
 			E_ProphetRouter othRouter = (E_ProphetRouter)other.getRouter();
-			
+
 			if (othRouter.isTransferring()) {
 				continue; // skip hosts that are transferring
 			}
-			
+
+			// Resource state of the neighbour, computed once per connection
+			// (not per message) since it does not depend on which message
+			// is being considered.
+			double curr_energy = (double) othRouter.getHost().getComBus().getProperty(EnergyModel.ENERGY_VALUE_ID);
+			double otherFreeBuffer = othRouter.getFreeBufferSize();
+			double otherMaxBuffer = othRouter.getBufferSize();
+			double otherBufferRatio = (otherMaxBuffer > 0) ? (otherFreeBuffer / otherMaxBuffer) : 1.0;
+			// Damping factor in (0, 1] reflecting how fast this neighbour's
+			// energy has been dropping since we last met it (see
+			// computeEnergyDamping()); 1.0 means "no damping".
+			double damping = computeEnergyDamping(other, curr_energy);
+
 			for (Message m : msgCollection) {
 				if (othRouter.hasMessage(m.getId())) {
 					continue; // skip messages that the other one has
 				}
-				
-				double curr_energy = (double) othRouter.getHost().getComBus().getProperty(EnergyModel.ENERGY_VALUE_ID);
+
 				DTNHost dest = m.getTo(); //creat the object of the destination of the msg to contain destination ID
 				String key = m.getId() + "<->" + m.getFrom().toString() + "<->" + dest.toString(); ///sbu, we are getting the msg ID, Source ID and the destinatio ID od the current msg (Ack_table)
-				if (othRouter.delivered.containsKey(key)) {
+				if (ackEnabled && othRouter.delivered.containsKey(key)) {
 					int cnt = (int) othRouter.delivered.get(key);
 					this.delivered.put(key, ++cnt);///update Ack_Table
 					msg_to_be_deleted.add(m);//delate the msg
 					continue;
 					}
-				// if energy of neighbour host is less than the battery level threshold and neighbour host is not the destination node
-				if (curr_energy < this.battery_level_threshold && !dest.equals(other)) {
+				// EA-PRoPHET safety gate (report §4): even if the neighbour has a
+				// higher delivery predictability, refuse to hand it more copies
+				// when its residual battery OR its free buffer space is below the
+				// configured safety threshold — unless it is the message's own
+				// destination, which should always be allowed to receive it.
+				if ((curr_energy < this.battery_level_threshold || otherBufferRatio < this.threshold)
+						&& !dest.equals(other)) {
 				continue;
 				}
-				
+
 				//if other node is destination node then Increase computional performance and save energy by skipping metric computions
-				
-				if (othRouter.getPredFor(m.getTo()) > getPredFor(m.getTo())) {
-					// the other node has higher probability of delivery
+
+				double othPredForDest = othRouter.getPredFor(dest) * damping;
+				if (othPredForDest > getPredFor(dest)) {
+					// the other node has higher (energy-damped) probability of delivery
 					messages.add(new Tuple<Message, Connection>(m,con));
-					this.delivered.put(key, 1);
+					if (ackEnabled) { this.delivered.put(key, 1); }
 				}
-			}			
+			}
 		}
 		
 		if (messages.size() == 0) {
@@ -311,10 +384,43 @@ public class E_ProphetRouter extends ActiveRouter {
 				// sort the message-connection tuples
 				Collections.sort(messages, new TupleComparator());
 				return tryMessagesForConnected(messages); // try to send messages
-				}		
-			
-		
-	
+				}
+
+
+	/**
+	 * Estimates how fast {@code other}'s residual energy has been dropping
+	 * since we last met it, and turns that into a damping factor in (0, 1]
+	 * that is applied to its delivery predictability before comparing it
+	 * with ours. A faster energy drop -> a smaller factor -> {@code other}
+	 * needs a bigger predictability edge before we hand it more copies,
+	 * which discourages piling messages onto nodes that are burning through
+	 * their battery quickly (report §4). transFactor (setting
+	 * E_ProphetRouter.transmissionFactor) tunes how strongly the drop rate
+	 * is weighted; transFactor <= 0 disables damping entirely (factor stays
+	 * 1.0), which restores the original undamped GRTR comparison.
+	 *
+	 * @param other the neighbour host just encountered
+	 * @param curr_energy other's current residual energy
+	 * @return damping factor in (0, 1]
+	 */
+	private double computeEnergyDamping(DTNHost other, double curr_energy) {
+		double now = SimClock.getTime();
+		double damping = 1.0;
+		double[] prev = this.energyHistory.get(other);
+
+		if (prev != null && transFactor > 0) {
+			double elapsed = now - prev[1];
+			double drop = prev[0] - curr_energy; // positive if energy fell
+			if (elapsed > 0 && drop > 0) {
+				double rate = drop / elapsed; // energy units per second
+				damping = 1.0 / (1.0 + transFactor * rate);
+			}
+		}
+
+		this.energyHistory.put(other, new double[] {curr_energy, now});
+		return damping;
+	}
+
 	/**
 	 * Comparator for Message-Connection-Tuples that orders the tuples by
 	 * their delivery probability by the host on the other side of the 
@@ -362,7 +468,7 @@ public class E_ProphetRouter extends ActiveRouter {
 	return 0;
 	}
 	int i = super.receiveMessage(m, from);
-	if (m.getTo().equals(this.getHost()) && i == RCV_OK) {
+	if (ackEnabled && m.getTo().equals(this.getHost()) && i == RCV_OK) {
 	String ack_m = m.getId() + "<->" + m.getFrom().toString() + "<->" + m.getTo().toString(); //delear new ack_m to be sent to the last sender
 	Message ack_mes = new Message(this.getHost(), from, ack_m, -1); //creating ack_m with the size -1
 	from.receiveMessage(ack_mes, this.getHost()); //get the host for the last sender

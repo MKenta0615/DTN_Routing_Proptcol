@@ -1,0 +1,20 @@
+Message stats for scenario festival_scaled_ProphetV2Router_seed1
+sim_time: 32400.1000
+created: 4074
+started: 28893703
+relayed: 28882445
+aborted: 11249
+dropped: 28732097
+removed: 0
+delivered: 2966
+delivery_prob: 0.7280
+response_prob: 0.0000
+overhead_ratio: 9736.8439
+latency_avg: 191.0211
+latency_med: 151.4000
+hopcount_avg: 5.3361
+hopcount_med: 5
+buffertime_avg: 140.0550
+buffertime_med: 49.5000
+rtt_avg: NaN
+rtt_med: NaN

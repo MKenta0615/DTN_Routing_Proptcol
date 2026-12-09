@@ -1,0 +1,35 @@
+waiting for sim time >= 22500 in experiments/results/profile_fuzzy/ProphetRouterFuzzy/seed1/run.log
+sampling pid 67976 from sim time 22578
+sampled -> experiments/results/profile_fuzzy/ProphetRouterFuzzy/seed1/stacks.txt
+
+== 先頭フレーム (全150回)
+  32 (21.3%)  routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+  20 (13.3%)  core.DTNHost.getConnections(DTNHost.java:179)
+  20 (13.3%)  java.util.HashMap.valuesToArray(java.base@21.0.4/HashMap.java:980)
+  17 (11.3%)  routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:370)
+  11 ( 7.3%)  java.util.ArrayList.<init>(java.base@21.0.4/ArrayList.java:181)
+  10 ( 6.7%)  routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:311)
+   8 ( 5.3%)  interfaces.SimpleBroadcastInterface.update(SimpleBroadcastInterface.java:93)
+   8 ( 5.3%)  routing.ProphetRouterFuzzy.getRelayFitness(ProphetRouterFuzzy.java:219)
+   4 ( 2.7%)  interfaces.SimpleBroadcastInterface.connect(SimpleBroadcastInterface.java:48)
+   4 ( 2.7%)  routing.ProphetRouterFuzzy.ageDeliveryPreds(ProphetRouterFuzzy.java:205)
+
+== 自分のコードで最初のフレーム (全150回)
+  32 (21.3%)  routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:301)
+  20 (13.3%)  core.DTNHost.getConnections(DTNHost.java:179)
+  20 (13.3%)  routing.ActiveRouter.requestDeliverableMessages(ActiveRouter.java:117)
+  17 (11.3%)  routing.ActiveRouter.getMessagesForConnected(ActiveRouter.java:370)
+  11 ( 7.3%)  core.Message.copyFrom(Message.java:270)
+  10 ( 6.7%)  routing.ProphetRouterFuzzy.tryOtherMessages(ProphetRouterFuzzy.java:311)
+   8 ( 5.3%)  interfaces.SimpleBroadcastInterface.update(SimpleBroadcastInterface.java:93)
+   8 ( 5.3%)  routing.ProphetRouterFuzzy.getRelayFitness(ProphetRouterFuzzy.java:219)
+   4 ( 2.7%)  interfaces.SimpleBroadcastInterface.connect(SimpleBroadcastInterface.java:48)
+   4 ( 2.7%)  routing.ProphetRouterFuzzy.ageDeliveryPreds(ProphetRouterFuzzy.java:205)
+
+== 呼び出し元の連なり (全150回)
+  44 (29.3%)  routing.ProphetRouterFuzzy.tryOtherMessages <- routing.ProphetRouterFuzzy.update <- core.DTNHost.update
+  21 (14.0%)  routing.ActiveRouter.requestDeliverableMessages <- core.DTNHost.requestDeliverableMessages <- routing.ActiveRouter.exchangeDeliverableMessages
+  17 (11.3%)  routing.ActiveRouter.getMessagesForConnected <- routing.ActiveRouter.exchangeDeliverableMessages <- routing.ProphetRouterFuzzy.update
+  14 ( 9.3%)  core.DTNHost.getConnections <- routing.ActiveRouter.getConnections <- routing.ActiveRouter.getMessagesForConnected
+  11 ( 7.3%)  core.Message.copyFrom <- core.Message.replicate <- core.CBRConnection.startTransfer
+   8 ( 5.3%)  interfaces.SimpleBroadcastInterface.update <- core.DTNHost.update <- core.World.updateHosts

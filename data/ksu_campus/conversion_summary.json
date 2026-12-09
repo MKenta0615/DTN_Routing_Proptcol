@@ -1,0 +1,67 @@
+{
+ "origin_lonlat": [
+  135.753,
+  35.0675
+ ],
+ "projection": "local equirectangular (meters), origin at bbox SW corner, then shifted by [SHIFT_X, SHIFT_Y] so all coords are positive",
+ "shift_m": [
+  232.96,
+  299.03
+ ],
+ "m_per_deg_lon": 91208.38,
+ "m_per_deg_lat": 110941.867,
+ "extent_meters": {
+  "min_x": 25.0,
+  "min_y": 25.0,
+  "max_x": 1580.1,
+  "max_y": 1638.09,
+  "width": 1555.1,
+  "height": 1613.09
+ },
+ "suggested_worldSize": [
+  1650,
+  1700
+ ],
+ "way_counts": {
+  "main_roads": 3,
+  "roads": 45,
+  "pedestrian_paths": 196
+ },
+ "total_length_m": {
+  "main_roads": 1682.2,
+  "roads": 6027.1,
+  "pedestrian_paths": 8531.8
+ },
+ "skipped_ways": [
+  [
+   "203976322",
+   "bus_stop",
+   5
+  ]
+ ],
+ "building_poi_count": 35,
+ "connectivity_filter": {
+  "note": "The ONE's MapBasedMovement.checkMapConnectedness() requires the WHOLE combined graph (all mapFileN files together) to be a single connected component, or the simulator refuses to start (SettingsError: 'SimMap is not fully connected'). The raw OSM extract contained 2 small fragments not reachable from the main campus network by any mapped road/path, so they were removed from roads.wkt / pedestrian_paths.wkt. See excluded_ways.json for the full list (10 ways / 333 nodes).",
+  "excluded_way_count": 10,
+  "excluded_components": [
+   {
+    "size_nodes": 328,
+    "gap_from_main_m": 73.16,
+    "description": "5 track ways + 1 footway (ids 128515362, 128515412, 128515592, 128515653, 128515792, 1148278475, 1148278476, 1148278479, 1148278480) northeast of the main campus (around x:950-1580, y:240-1000) -- likely a hillside/service trail network (Mt. Kamiyama side), not reachable from the paved campus circulation network."
+   },
+   {
+    "size_nodes": 5,
+    "gap_from_main_m": 18.88,
+    "description": "1 isolated 'steps' way (id 242496473) near x:405-413,y:955-1028, not connected to any other mapped way."
+   }
+  ],
+  "poi_distance_to_retained_network_m": {
+   "kamiyama_hall": 13.86,
+   "ichibariki": 2.95,
+   "banyukan": 12.51,
+   "sansaro": 0.0,
+   "sagittarius": 21.08,
+   "bldg12": 12.69
+  }
+ }
+}

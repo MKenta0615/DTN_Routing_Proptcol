@@ -1,0 +1,165 @@
+#
+# KSU Kamiyama Festival Simulation - 1日(9時間: 10:00-19:00)の来場者行動版
+#
+# 初期の設定をもとに、次の点を変えた新しい設定:
+#  - 来場者(Group1)を 300 -> 500 人にし、移動を FestivalMovement に変更。
+#    来場者は「ステージを見る人(観覧派)」と「見ない人(非観覧派)」に分かれ、
+#    観覧派は公演の時刻に合わせて神山ホール/ピロティステージに集まり、終わると散る。
+#    それ以外の時間・人は、これまで通り模擬店6エリアを巡る。
+#  - ホスト番号: 来場者0-499 / スタッフ500-514 / 滞留群衆515-534 / 模擬店535-570。
+#  - 時刻の対応: シミュレーション時間(秒) = (実時刻 - 10:00) x 3600。 endTime 32400 = 19:00。
+#
+# 公演の時間割(2026/11/1(日)):
+#  神山ホール   : 10:30-11:20 / 15:10-16:00 / 16:20-17:10 / 17:30-18:20 (K21)
+#  ピロティ(雄飛館前, KSU BAND FES): 10:30-18:00 の50分枠 x 9 (連続)
+#
+# 観覧派の割合・行く確率・滞在時間の値は実データがなく、仮定(感度分析の対象)。
+# メッセージ(口コミ)の設定は experiments/festival/review.txt を後ろに重ねて指定する。
+#
+## Scenario settings
+Scenario.name = KSU_KamiyamaFestival_OneDay
+Scenario.simulateConnections = true
+Scenario.updateInterval = 0.1
+Scenario.endTime = 32400
+
+# energy settings
+Group.initialEnergy = 3000, 5000
+Group.scanEnergy = 0.1
+Group.transmitEnergy = 0.2
+Group.scanResponseEnergy = 0.1
+
+## Interface settings
+btInterface.type = SimpleBroadcastInterface
+btInterface.transmitSpeed = 250k
+btInterface.transmitRange = 10
+
+## Router settings
+E_ProphetRouter.secondsInTimeUnit = 30
+E_ProphetRouter.beta = 0.25
+E_ProphetRouter.threshold = 0.2
+E_ProphetRouter.battery_level_threshold = 600
+E_ProphetRouter.transmissionFactor = 6
+
+ProphetV2Router.secondsInTimeUnit = 30
+ProphetV2Router.beta = 0.25
+
+ProphetRouterFuzzy.secondsInTimeUnit = 30
+ProphetRouterFuzzy.beta = 0.25
+
+Group.movementModel = ShortestPathMapBasedMovement
+
+# POI（目的地）: 一般客(Group1)が向かう模擬店6エリア
+PointsOfInterest.nrofPoiFiles = 6
+PointsOfInterest.poiFile1 = data/ksu_campus/poi_kamiyama_hall.wkt
+PointsOfInterest.poiFile2 = data/ksu_campus/poi_ichibariki.wkt
+PointsOfInterest.poiFile3 = data/ksu_campus/poi_banyukan.wkt
+PointsOfInterest.poiFile4 = data/ksu_campus/poi_sansaro.wkt
+PointsOfInterest.poiFile5 = data/ksu_campus/poi_sagittarius.wkt
+PointsOfInterest.poiFile6 = data/ksu_campus/poi_bldg12.wkt
+
+## Common Group settings
+Group.router = ProphetV2Router
+Group.nrofInterfaces = 1
+Group.bufferSize = 5M
+Group.waitTime = 60, 300
+Group.speed = 0.5, 1.5
+Group.msgTtl = 300
+Group.interface1 = btInterface
+
+## Node Group settings
+Scenario.nrofHostGroups = 9
+
+# Group1: 一般客 (500人) 観覧派/非観覧派を持つ FestivalMovement
+Group1.groupID = guest
+Group1.nrofHosts = 500
+Group1.movementModel = FestivalMovement
+Group1.pois = 1, 0.2, 2, 0.2, 3, 0.1, 4, 0.2, 5, 0.1, 6, 0.2
+
+# Group2: 巡回スタッフ (15人)
+Group2.groupID = staff
+Group2.nrofHosts = 15
+
+# Group3: 滞留群衆 (20人)
+Group3.groupID = crowd
+Group3.nrofHosts = 20
+
+# Group4: 模擬店（神山ホールエリア）= poi_kamiyama_hall.wkt
+Group4.groupID = booth_hall
+Group4.nrofHosts = 6
+Group4.movementModel = StationaryMovement
+Group4.nodeLocation = 564, 946
+
+# Group5: 模擬店（壱馬力エリア）
+Group5.groupID = booth_ichi
+Group5.nrofHosts = 6
+Group5.movementModel = StationaryMovement
+Group5.nodeLocation = 591, 1077
+
+# Group6: 模擬店（万有館エリア）= poi_banyukan.wkt
+Group6.groupID = booth_banyu
+Group6.nrofHosts = 6
+Group6.movementModel = StationaryMovement
+Group6.nodeLocation = 682, 925
+
+# Group7: 模擬店（三叉路エリア）
+Group7.groupID = booth_sansaro
+Group7.nrofHosts = 6
+Group7.movementModel = StationaryMovement
+Group7.nodeLocation = 618, 951
+
+# Group8: 模擬店（サギタリウスエリア）= poi_sagittarius.wkt
+Group8.groupID = booth_sagi
+Group8.nrofHosts = 6
+Group8.movementModel = StationaryMovement
+Group8.nodeLocation = 701, 1092
+
+# Group9: 模擬店（12号館エリア）= poi_bldg12.wkt
+Group9.groupID = booth_bldg12
+Group9.nrofHosts = 6
+Group9.movementModel = StationaryMovement
+Group9.nodeLocation = 673, 1104
+
+## Message creation (既定値。口コミの本番設定は experiments/festival/review.txt が上書きする)
+Events.nrof = 1
+Events1.class = MessageEventGenerator
+Events1.interval = 12, 24
+Events1.size = 5k, 30k
+Events1.hosts = 0, 500
+Events1.tohosts = 0, 500
+Events1.prefix = R
+
+## Stage (FestivalMovement)
+# ステージ位置: 神山ホール = 既存のPOI1と同じ点 / ピロティ = 雄飛館(779,547)の前の道路ノード
+FestivalMovement.nrofStages = 2
+FestivalMovement.stage1Poi = data/ksu_campus/poi_kamiyama_hall.wkt
+FestivalMovement.stage1Slots = 1800, 4800, 18600, 21600, 22800, 25800, 27000, 30000
+FestivalMovement.stage2Poi = data/ksu_campus/poi_pilotis_stage.wkt
+FestivalMovement.stage2Slots = 1800, 4800, 4800, 7800, 7800, 10800, 10800, 13800, 13800, 16800, 16800, 19800, 19800, 22800, 22800, 25800, 25800, 28800
+# 観覧派の割合 / 観覧派が各公演枠に行く確率 / 滞在時間(秒) / 開演の何秒前から集まるか
+FestivalMovement.watcherRatio = 0.5
+FestivalMovement.attendProb = 0.3
+FestivalMovement.stayMin = 600
+FestivalMovement.stayMax = 3000
+FestivalMovement.leadTime = 600
+# ステージの周りに散らばる半径(m)。観客を1点に重ねず、実際の人だかりの広がりに近づける
+FestivalMovement.stageSpread = 15
+
+## Movement & World settings
+MovementModel.rngSeed = 1
+MovementModel.worldSize = 1650, 1700
+
+MapBasedMovement.nrofMapFiles = 3
+MapBasedMovement.mapFile1 = data/ksu_campus/main_roads.wkt
+MapBasedMovement.mapFile2 = data/ksu_campus/roads.wkt
+MapBasedMovement.mapFile3 = data/ksu_campus/pedestrian_paths.wkt
+
+## Reports
+Report.nrofReports = 4
+Report.reportDir = reports/
+Report.report1 = MessageStatsReport
+Report.report2 = EnergyLevelReport
+Report.report3 = DeliveredMessagesReport
+Report.report4 = StageCrowdReport
+Report.granularity = 3600
+StageCrowdReport.granularity = 300
+StageCrowdReport.radius = 15

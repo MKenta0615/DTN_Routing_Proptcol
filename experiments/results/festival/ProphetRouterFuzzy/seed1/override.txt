@@ -1,0 +1,4 @@
+Group.router = ProphetRouterFuzzy
+MovementModel.rngSeed = 1
+Scenario.name = festival_ProphetRouterFuzzy_seed1
+Report.reportDir = experiments/results/festival/ProphetRouterFuzzy/seed1/

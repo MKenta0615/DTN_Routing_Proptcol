@@ -1,0 +1,20 @@
+Message stats for scenario sanga_E_ProphetRouter_seed1
+sim_time: 16080.0000
+created: 1306
+started: 109441
+relayed: 108750
+aborted: 691
+dropped: 45694
+removed: 63723
+delivered: 633
+delivery_prob: 0.4847
+response_prob: 0.0000
+overhead_ratio: 170.8009
+latency_avg: 496.5766
+latency_med: 318.5000
+hopcount_avg: 3.6698
+hopcount_med: 3
+buffertime_avg: 474.1305
+buffertime_med: 283.0000
+rtt_avg: NaN
+rtt_med: NaN

@@ -1,0 +1,4 @@
+Group.router = ProphetRouterFuzzy
+MovementModel.rngSeed = 1
+Scenario.name = profile_fuzzy_ProphetRouterFuzzy_seed1
+Report.reportDir = experiments/results/profile_fuzzy/ProphetRouterFuzzy/seed1/

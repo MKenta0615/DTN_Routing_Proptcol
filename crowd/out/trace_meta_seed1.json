@@ -1,0 +1,22 @@
+{
+ "seed": 1,
+ "n": 400,
+ "end_time": 16080,
+ "kickoff": 6000,
+ "first_half_end": 8760,
+ "second_half_start": 9660,
+ "full_time": 12480,
+ "shift": [
+  260.0,
+  0.0
+ ],
+ "world_size": [
+  332.0,
+  229.0
+ ],
+ "trace_lines": 121192,
+ "server_in_one": [
+  311.0,
+  30.0
+ ]
+}

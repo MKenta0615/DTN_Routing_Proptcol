@@ -1,0 +1,110 @@
+
+FUNCTION_BLOCK fuzzyEnergy	// Block definition (there may be more than one block per file)
+
+// [Fix/Extension, 2026-09, based on NotebookLM report "The ONEシミュレータに
+// おけるPRoPHETプロトコルおよびその進化系...の理論的・構造的解析レポート", §5]
+// Added "pred_val" (PRoPHET's delivery predictability P(a,b) to the message's
+// destination) as a third fuzzy input, alongside current_Energy and
+// free_Buffer, so that predictability is combined with resource state
+// INSIDE the fuzzy inference itself (Mamdani FIS), instead of being blended
+// in afterwards with a plain weighted sum in Java. The rule base below keeps
+// the original 2D (energy x buffer) "resource fitness" table exactly as it
+// was, then folds in pred_val using the same MIN operator the rule block
+// already uses for AND, i.e. final ToU level = MIN(resource level, pred
+// level). This means good predictability can never make up for a resource
+// state below the safety threshold (matches the report's own example rule:
+// "IF pred=High AND energy=Low THEN score=Low"), while a low predictability
+// still caps the score even when resources are excellent (a node unlikely
+// to deliver the message isn't worth relaying to just because it is
+// healthy).
+
+VAR_INPUT				// Define input variables
+	current_Energy : REAL;
+	free_Buffer : REAL;
+	pred_val : REAL;
+END_VAR
+
+VAR_OUTPUT				// Define output variable
+	ToU : REAL;
+END_VAR
+
+FUZZIFY current_Energy			// Fuzzify input variable 'current_Energy': {'low', 'fmedium' , 'high'}
+	TERM elow := (0, 1) (0.5, 0) ;
+	TERM emedium := (0, 0) (0.5, 1) (1, 0) ;
+	TERM ehigh := (0.5, 0) (1, 1) ;
+END_FUZZIFY
+
+FUZZIFY free_Buffer			// Fuzzify input variable 'free_Buffer': { 'small', 'tmedium' , 'large' }
+	TERM blow := (0, 1) (0.2, 1) (0.5, 0) ;
+	TERM bmedium := (0.2, 0) (0.5, 1) (0.8, 0) ;
+	TERM bhigh := (0.5, 0) (0.8, 1) (1, 1) ;
+END_FUZZIFY
+
+FUZZIFY pred_val			// Fuzzify input variable 'pred_val': PRoPHET delivery predictability P(a,b), { 'low', 'medium', 'high' }
+	TERM plow := (0, 1) (0.5, 0) ;
+	TERM pmedium := (0, 0) (0.5, 1) (1, 0) ;
+	TERM phigh := (0.5, 0) (1, 1) ;
+END_FUZZIFY
+
+DEFUZZIFY ToU			// Defzzzify output variable 'priority' : {'bad', 'good', 'excelent' }
+	TERM bad := (0, 1) (0.5, 0) ;
+	TERM good := (0, 0) (0.5, 1) (1, 0) ;
+	TERM  excelent := (0.5, 0) (1, 1) ;
+	METHOD : COA;		// Use 'Center Of Gravity' defuzzification method
+	DEFAULT := 0;		// Default value is 0 (if no rule activates defuzzifier)
+        RANGE := (0.0 .. 1.0) ; // Just used to chech 'RANGE' grammar
+END_DEFUZZIFY
+
+RULEBLOCK no1
+	AND : MIN;			// Use 'min' for 'and' (also implicit use 'max' for 'or' to fulfill DeMorgan's Law)
+	ACT : MIN;			// Use 'min' activation method
+	ACCU : MAX;			// Use 'max' accumulation method
+
+	// --- current_Energy IS ehigh, free_Buffer IS blow  -> resource level = bad ---
+	RULE 1  : IF current_Energy IS ehigh AND free_Buffer IS blow    AND pred_val IS plow    THEN ToU IS bad;
+	RULE 2  : IF current_Energy IS ehigh AND free_Buffer IS blow    AND pred_val IS pmedium THEN ToU IS bad;
+	RULE 3  : IF current_Energy IS ehigh AND free_Buffer IS blow    AND pred_val IS phigh   THEN ToU IS bad;
+
+	// --- current_Energy IS ehigh, free_Buffer IS bmedium -> resource level = excellent ---
+	RULE 4  : IF current_Energy IS ehigh AND free_Buffer IS bmedium AND pred_val IS plow    THEN ToU IS bad;
+	RULE 5  : IF current_Energy IS ehigh AND free_Buffer IS bmedium AND pred_val IS pmedium THEN ToU IS good;
+	RULE 6  : IF current_Energy IS ehigh AND free_Buffer IS bmedium AND pred_val IS phigh   THEN ToU IS excelent;
+
+	// --- current_Energy IS ehigh, free_Buffer IS bhigh -> resource level = excellent ---
+	RULE 7  : IF current_Energy IS ehigh AND free_Buffer IS bhigh   AND pred_val IS plow    THEN ToU IS bad;
+	RULE 8  : IF current_Energy IS ehigh AND free_Buffer IS bhigh   AND pred_val IS pmedium THEN ToU IS good;
+	RULE 9  : IF current_Energy IS ehigh AND free_Buffer IS bhigh   AND pred_val IS phigh   THEN ToU IS excelent;
+
+	// --- current_Energy IS emedium, free_Buffer IS blow -> resource level = bad ---
+	RULE 10 : IF current_Energy IS emedium AND free_Buffer IS blow    AND pred_val IS plow    THEN ToU IS bad;
+	RULE 11 : IF current_Energy IS emedium AND free_Buffer IS blow    AND pred_val IS pmedium THEN ToU IS bad;
+	RULE 12 : IF current_Energy IS emedium AND free_Buffer IS blow    AND pred_val IS phigh   THEN ToU IS bad;
+
+	// --- current_Energy IS emedium, free_Buffer IS bmedium -> resource level = good ---
+	RULE 13 : IF current_Energy IS emedium AND free_Buffer IS bmedium AND pred_val IS plow    THEN ToU IS bad;
+	RULE 14 : IF current_Energy IS emedium AND free_Buffer IS bmedium AND pred_val IS pmedium THEN ToU IS good;
+	RULE 15 : IF current_Energy IS emedium AND free_Buffer IS bmedium AND pred_val IS phigh   THEN ToU IS good;
+
+	// --- current_Energy IS emedium, free_Buffer IS bhigh -> resource level = good ---
+	RULE 16 : IF current_Energy IS emedium AND free_Buffer IS bhigh   AND pred_val IS plow    THEN ToU IS bad;
+	RULE 17 : IF current_Energy IS emedium AND free_Buffer IS bhigh   AND pred_val IS pmedium THEN ToU IS good;
+	RULE 18 : IF current_Energy IS emedium AND free_Buffer IS bhigh   AND pred_val IS phigh   THEN ToU IS good;
+
+	// --- current_Energy IS elow, free_Buffer IS blow -> resource level = bad ---
+	RULE 19 : IF current_Energy IS elow AND free_Buffer IS blow    AND pred_val IS plow    THEN ToU IS bad;
+	RULE 20 : IF current_Energy IS elow AND free_Buffer IS blow    AND pred_val IS pmedium THEN ToU IS bad;
+	RULE 21 : IF current_Energy IS elow AND free_Buffer IS blow    AND pred_val IS phigh   THEN ToU IS bad;
+
+	// --- current_Energy IS elow, free_Buffer IS bmedium -> resource level = bad ---
+	RULE 22 : IF current_Energy IS elow AND free_Buffer IS bmedium AND pred_val IS plow    THEN ToU IS bad;
+	RULE 23 : IF current_Energy IS elow AND free_Buffer IS bmedium AND pred_val IS pmedium THEN ToU IS bad;
+	RULE 24 : IF current_Energy IS elow AND free_Buffer IS bmedium AND pred_val IS phigh   THEN ToU IS bad;
+
+	// --- current_Energy IS elow, free_Buffer IS bhigh -> resource level = good ---
+	RULE 25 : IF current_Energy IS elow AND free_Buffer IS bhigh   AND pred_val IS plow    THEN ToU IS bad;
+	RULE 26 : IF current_Energy IS elow AND free_Buffer IS bhigh   AND pred_val IS pmedium THEN ToU IS good;
+	RULE 27 : IF current_Energy IS elow AND free_Buffer IS bhigh   AND pred_val IS phigh   THEN ToU IS good;
+
+END_RULEBLOCK
+
+END_FUNCTION_BLOCK
