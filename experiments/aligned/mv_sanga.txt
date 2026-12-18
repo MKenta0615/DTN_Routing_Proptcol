@@ -1,0 +1,5 @@
+Group1.movementModel = ExternalMovement
+ExternalMovement.file = experiments/aligned/inputs/trace_sanga_seed1.txt
+ExternalMovement.nrofPreload = 20
+MovementModel.worldSize = 1049, 359
+Events1.filePath = experiments/aligned/inputs/events_sanga_seed1.txt

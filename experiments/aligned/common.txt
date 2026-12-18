@@ -1,0 +1,50 @@
+# 条件をそろえた比較実験: 3つの行動パターンに共通の設定。
+# この後ろに mv_<シナリオ>.txt (人の動き) と実行ごとの上書きを重ねる。
+Scenario.simulateConnections = true
+Scenario.updateInterval = 0.5
+Scenario.endTime = 16080
+
+btInterface.type = SimpleBroadcastInterface
+btInterface.transmitSpeed = 250k
+btInterface.transmitRange = 10
+
+ProphetV2Router.secondsInTimeUnit = 30
+ProphetV2Router.beta = 0.25
+ProphetRouterFuzzy.secondsInTimeUnit = 30
+ProphetRouterFuzzy.beta = 0.25
+ProphetRouterFuzzy.weightBattery = 0.5
+ProphetRouterFuzzy.weightPred = 0.5
+E_ProphetRouter.secondsInTimeUnit = 30
+E_ProphetRouter.beta = 0.25
+E_ProphetRouter.threshold = 0.2
+E_ProphetRouter.battery_level_threshold = 1000
+E_ProphetRouter.transmissionFactor = 1
+
+Group.nrofInterfaces = 1
+Group.interface1 = btInterface
+Group.bufferSize = 5M
+Group.msgTtl = 30
+Group.initialEnergy = 2000, 5000
+Group.scanEnergy = 0.07
+Group.scanResponseEnergy = 0.07
+Group.transmitEnergy = 0.35
+Group.baseEnergy = 0.01
+
+Scenario.nrofHostGroups = 1
+Group1.groupID = p
+Group1.nrofHosts = 300
+
+Events.nrof = 1
+Events1.class = ExternalEventsQueue
+
+MovementModel.warmup = 0
+Optimization.cellSizeMult = 5
+Optimization.randomizeUpdateOrder = true
+
+Report.nrofReports = 5
+Report.report1 = MessageStatsReport
+Report.report2 = EnergyLevelReport
+Report.report3 = DeliveredMessagesReport
+Report.report4 = CreatedMessagesReport
+Report.report5 = ConnectivityONEReport
+Report.granularity = 600
