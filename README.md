@@ -22,8 +22,7 @@
 - ベース: The ONE v1.5.1 と、E-PRoPHET の元コード
   <https://github.com/SibusisoShabalala/Eenrgy-Efficient-Prophet_Routing_Protocol> (2025-12-01 に取得)。
 - 取得後に変更したもの:
-  - `src/routing/E_ProphetRouter.java`: 電池しきい値の設定キーの修正、空きバッファ条件の追加、
-    電池の減り方による予測値の割引 (割引の式は独自実装)。変更履歴はファイル先頭のコメントにあります。
+  - `src/routing/E_ProphetRouter.java`
   - `src/routing/ProphetV2Router.java`
   - `src/gui/DTNSimGUI.java`: DTN2 連携 (`DTN2Manager`) の呼び出しをコメントアウト。
     あわせて DTN2 連携 (`DTN2Manager.java`, `DTN2Events.java`, `DTN2Reporter.java`)、`src/test/`、`src/lib/` は取り除いてあります。
