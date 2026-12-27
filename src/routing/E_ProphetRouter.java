@@ -3,33 +3,7 @@
  *Edited by Sibusiso Shabalala (to make it Energy Efficient Routing Protocol) 
  * Released under GPLv3. See LICENSE.txt for details. 
  *
- * [Fix, 2026-07] The static initializer was reading the setting key
- * "E_ProphetRouter.transFactor" into battery_level_threshold instead of
- * "E_ProphetRouter.battery_level_threshold". This meant the intended
- * battery_level_threshold value from the settings file (e.g. 600) was
- * never actually used; the field silently held whatever transFactor was
- * set to instead. Corrected below so battery_level_threshold reads its
- * own setting key.
- *
- * [Fix/Extension, 2026-09, based on NotebookLM report "The ONEシミュレータに
- * おけるPRoPHETプロトコルおよびその進化系...の理論的・構造的解析レポート", §4]
- * Two deviations from the EA-PRoPHET design described in the report were
- * found and fixed:
- *  1. "threshold" and "transFactor" were read from settings but never
- *     referenced anywhere else in the class (dead code) — EA-PRoPHET is
- *     supposed to gate forwarding on BOTH residual energy AND available
- *     buffer space, but only the energy check existed. "threshold" is now
- *     used as the minimum acceptable free-buffer ratio on the candidate
- *     relay, mirroring the existing battery_level_threshold check.
- *  2. The report also calls for "reducing the encounter weighting based on
- *     the neighbour's energy depletion rate" so popular/relay-heavy nodes
- *     are not driven to early battery death. The source material does not
- *     give an exact formula for this, so computeEnergyDamping() below is
- *     our own tunable implementation built on the previously-unused
- *     transmissionFactor setting: it tracks each neighbour's energy across
- *     encounters and damps its delivery predictability in proportion to how
- *     fast that energy is dropping. Setting transmissionFactor = 0 disables
- *     this and restores the original, undamped GRTR comparison.
+ * Modified in 2026.
  */
 package routing;
 
@@ -182,8 +156,7 @@ public class E_ProphetRouter extends ActiveRouter {
 
 	/**
 	 * Initializes the per-neighbour energy history used for the EA-PRoPHET
-	 * energy-depletion-rate damping (see the class-level [Fix/Extension,
-	 * 2026-09] note).
+	 * energy-depletion-rate damping.
 	 */
 	private void initEnergyHistory() {
 		this.energyHistory = new HashMap<DTNHost, double[]>();
@@ -345,7 +318,7 @@ public class E_ProphetRouter extends ActiveRouter {
 					msg_to_be_deleted.add(m);//delate the msg
 					continue;
 					}
-				// EA-PRoPHET safety gate (report §4): even if the neighbour has a
+				// Safety gate: even if the neighbour has a
 				// higher delivery predictability, refuse to hand it more copies
 				// when its residual battery OR its free buffer space is below the
 				// configured safety threshold — unless it is the message's own
@@ -394,7 +367,7 @@ public class E_ProphetRouter extends ActiveRouter {
 	 * with ours. A faster energy drop -> a smaller factor -> {@code other}
 	 * needs a bigger predictability edge before we hand it more copies,
 	 * which discourages piling messages onto nodes that are burning through
-	 * their battery quickly (report §4). transFactor (setting
+	 * their battery quickly. transFactor (setting
 	 * E_ProphetRouter.transmissionFactor) tunes how strongly the drop rate
 	 * is weighted; transFactor <= 0 disables damping entirely (factor stays
 	 * 1.0), which restores the original undamped GRTR comparison.
