@@ -1,0 +1,11 @@
+Group.router = E_ProphetRouter
+MovementModel.rngSeed = 1
+Scenario.name = calib_sanga_r10
+Report.reportDir = experiments/results/range_calib/sanga/r10/
+Scenario.endTime = 16080
+btInterface.transmitRange = 10
+Events.nrof = 0
+Report.nrofReports = 1
+Report.report1 = ConnectivityONEReport
+ExternalMovement.file = experiments/aligned/inputs_full/trace_sanga_seed1.txt
+MovementModel.worldSize = 1049, 359

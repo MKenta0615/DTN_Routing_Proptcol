@@ -1,0 +1,12 @@
+Run 1/1
+Running simulation 'aligned_full_festival_E_ProphetRouter_seed1'
+60.0 4709: 78.47 1/s
+120.0 7628: 48.64 1/s
+180.0 11236: 60.14 1/s
+240.0 16087: 80.84 1/s
+300.0 21124: 83.95 1/s
+360.0 29571: 140.79 1/s
+369.9 32400: 286.25 1/s
+Simulation done in 369.85s
+---
+All done in 370.22s

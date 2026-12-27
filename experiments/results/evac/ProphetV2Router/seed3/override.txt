@@ -1,0 +1,9 @@
+Group.router = ProphetV2Router
+MovementModel.rngSeed = 3
+Scenario.name = evac_ProphetV2Router_seed3
+Scenario.endTime = 21600
+Report.reportDir = experiments/results/evac/ProphetV2Router/seed3/
+Group1.nrofHosts = 300
+MovementModel.worldSize = 2286, 1847
+ExternalMovement.file = crowd/out/evac_trace_seed3.txt
+Events1.filePath = crowd/out/evac_events_seed3.txt

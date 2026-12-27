@@ -1,0 +1,7 @@
+Group.router = ProphetRouterFuzzy
+MovementModel.rngSeed = 3
+Scenario.name = aligned_full_sanga_ProphetRouterFuzzy_seed3
+Report.reportDir = experiments/results/aligned_full/sanga/ProphetRouterFuzzy/seed3/
+ExternalMovement.file = experiments/aligned/inputs_full/trace_sanga_seed3.txt
+Events1.filePath = experiments/aligned/inputs_full/events_sanga_seed3.txt
+MovementModel.worldSize = 1049, 359

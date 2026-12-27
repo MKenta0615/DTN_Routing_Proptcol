@@ -1,0 +1,20 @@
+Message stats for scenario evac_ProphetV2Router_seed2
+sim_time: 21600.0000
+created: 6660
+started: 1570826
+relayed: 1570714
+aborted: 108
+dropped: 1509176
+removed: 0
+delivered: 4568
+delivery_prob: 0.6859
+response_prob: 0.0000
+overhead_ratio: 342.8516
+latency_avg: 784.1950
+latency_med: 372.5000
+hopcount_avg: 4.9542
+hopcount_med: 4
+buffertime_avg: 863.5465
+buffertime_med: 191.0000
+rtt_avg: NaN
+rtt_med: NaN

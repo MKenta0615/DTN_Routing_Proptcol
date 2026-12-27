@@ -1,0 +1,10 @@
+Run 1/1
+Running simulation 'aligned_evac_E_ProphetRouter_seed1'
+60.0 6732: 112.19 1/s
+120.0 9582: 47.48 1/s
+180.0 11570: 33.14 1/s
+240.1 14865: 54.90 1/s
+258.6 16080: 65.43 1/s
+Simulation done in 258.59s
+---
+All done in 259.02s

@@ -1,0 +1,7 @@
+Group.router = ProphetV2Router
+MovementModel.rngSeed = 2
+Scenario.name = aligned_full_sanga_ProphetV2Router_seed2
+Report.reportDir = /private/tmp/claude-501/s/357729761284/scratchpad/diag/out/sanga/ProphetV2Router/seed2/
+ExternalMovement.file = experiments/aligned/inputs_full/trace_sanga_seed2.txt
+Events1.filePath = experiments/aligned/inputs_full/events_sanga_seed2.txt
+MovementModel.worldSize = 1049, 359

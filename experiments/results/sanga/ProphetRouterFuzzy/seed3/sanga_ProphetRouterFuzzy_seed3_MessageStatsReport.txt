@@ -1,0 +1,20 @@
+Message stats for scenario sanga_ProphetRouterFuzzy_seed3
+sim_time: 16080.0000
+created: 1348
+started: 1336743
+relayed: 1330246
+aborted: 6456
+dropped: 1330375
+removed: 0
+delivered: 302
+delivery_prob: 0.2240
+response_prob: 0.0000
+overhead_ratio: 4403.7881
+latency_avg: 510.3427
+latency_med: 259.0000
+hopcount_avg: 5.1854
+hopcount_med: 4
+buffertime_avg: 52.3862
+buffertime_med: 22.5000
+rtt_avg: NaN
+rtt_med: NaN

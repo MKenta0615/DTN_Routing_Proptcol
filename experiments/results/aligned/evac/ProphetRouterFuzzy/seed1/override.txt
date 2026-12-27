@@ -1,0 +1,6 @@
+Group.router = ProphetRouterFuzzy
+MovementModel.rngSeed = 1
+Scenario.name = aligned_evac_ProphetRouterFuzzy_seed1
+Report.reportDir = experiments/results/aligned/evac/ProphetRouterFuzzy/seed1/
+ExternalMovement.file = experiments/aligned/inputs/trace_evac_seed1.txt
+Events1.filePath = experiments/aligned/inputs/events_evac_seed1.txt

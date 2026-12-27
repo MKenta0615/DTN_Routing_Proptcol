@@ -1,0 +1,4 @@
+pred_higher 39478
+removed_not_delivered 12832
+rereceive 228
+start 39478

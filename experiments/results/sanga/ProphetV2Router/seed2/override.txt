@@ -1,0 +1,9 @@
+Group.router = ProphetV2Router
+MovementModel.rngSeed = 2
+Scenario.name = sanga_ProphetV2Router_seed2
+Scenario.endTime = 16080
+Report.reportDir = experiments/results/sanga/ProphetV2Router/seed2/
+Group1.nrofHosts = 800
+MovementModel.worldSize = 1049, 359
+ExternalMovement.file = crowd/out/sanga_trace_seed2.txt
+Events1.filePath = crowd/out/sanga_reviews_seed2.txt

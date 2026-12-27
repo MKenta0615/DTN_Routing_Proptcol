@@ -1,0 +1,9 @@
+Group.router = ProphetRouterFuzzy
+MovementModel.rngSeed = 3
+Scenario.name = sanga_ProphetRouterFuzzy_seed3
+Scenario.endTime = 16080
+Report.reportDir = experiments/results/sanga/ProphetRouterFuzzy/seed3/
+Group1.nrofHosts = 800
+MovementModel.worldSize = 1049, 359
+ExternalMovement.file = crowd/out/sanga_trace_seed3.txt
+Events1.filePath = crowd/out/sanga_reviews_seed3.txt

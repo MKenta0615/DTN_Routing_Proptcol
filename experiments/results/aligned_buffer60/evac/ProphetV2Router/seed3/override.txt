@@ -1,0 +1,9 @@
+Group.router = ProphetV2Router
+MovementModel.rngSeed = 3
+Scenario.name = aligned_full_evac_ProphetV2Router_seed3
+Report.reportDir = /private/tmp/claude-501/s/357729761284/scratchpad/diag/buf60/evac/ProphetV2Router/seed3/
+Scenario.endTime = 21600
+ExternalMovement.file = experiments/aligned/inputs_full/trace_evac_seed3.txt
+Events1.filePath = experiments/aligned/inputs_full/events_evac_seed3.txt
+MovementModel.worldSize = 2286, 1847
+Group.bufferSize = 60M

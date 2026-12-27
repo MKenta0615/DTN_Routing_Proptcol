@@ -1,0 +1,10 @@
+Run 1/1
+Running simulation 'calib_evac_r40'
+60.0 7285: 121.39 1/s
+255.2 7391: 0.54 1/s
+315.2 9227: 30.60 1/s
+375.2 13483: 70.92 1/s
+409.2 16080: 76.31 1/s
+Simulation done in 409.22s
+---
+All done in 409.39s

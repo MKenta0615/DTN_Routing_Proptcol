@@ -1,0 +1,7 @@
+# crowd/sanga_crowd.py が自動生成 (seed=2, 来場8000人, ONEノード800人)
+MovementModel.rngSeed = 2
+Scenario.endTime = 16080
+Group1.nrofHosts = 800
+MovementModel.worldSize = 1049, 359
+ExternalMovement.file = crowd/out/sanga_trace_seed2.txt
+Events1.filePath = crowd/out/sanga_reviews_seed2.txt

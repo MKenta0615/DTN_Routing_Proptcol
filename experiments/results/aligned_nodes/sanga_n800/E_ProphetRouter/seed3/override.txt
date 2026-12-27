@@ -1,0 +1,8 @@
+Group.router = E_ProphetRouter
+MovementModel.rngSeed = 3
+Scenario.name = aligned_nodes_sanga_n800_E_ProphetRouter_seed3
+Report.reportDir = experiments/results/aligned_nodes/sanga_n800/E_ProphetRouter/seed3/
+Group1.nrofHosts = 800
+Events1.filePath = experiments/aligned/inputs_full/events_sanga_n800_seed3.txt
+ExternalMovement.file = crowd/out/sanga_trace_seed3.txt
+MovementModel.worldSize = 1049, 359

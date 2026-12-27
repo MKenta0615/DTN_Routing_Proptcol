@@ -1,0 +1,20 @@
+Message stats for scenario aligned_nodes_festival_n20_E_ProphetRouter_seed3
+sim_time: 32400.0000
+created: 2875
+started: 10850
+relayed: 10625
+aborted: 224
+dropped: 4678
+removed: 6132
+delivered: 2642
+delivery_prob: 0.9190
+response_prob: 0.0000
+overhead_ratio: 3.0216
+latency_avg: 481.5761
+latency_med: 406.5000
+hopcount_avg: 1.3993
+hopcount_med: 1
+buffertime_avg: 559.4619
+buffertime_med: 447.5000
+rtt_avg: NaN
+rtt_med: NaN

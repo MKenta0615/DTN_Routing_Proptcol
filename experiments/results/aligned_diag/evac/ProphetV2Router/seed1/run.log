@@ -1,0 +1,9 @@
+Run 1/1
+Running simulation 'aligned_full_evac_ProphetV2Router_seed1'
+60.0 7785: 129.69 1/s
+120.0 12765: 82.99 1/s
+180.0 19568: 113.39 1/s
+192.0 21600: 170.28 1/s
+Simulation done in 191.79s
+---
+All done in 192.44s

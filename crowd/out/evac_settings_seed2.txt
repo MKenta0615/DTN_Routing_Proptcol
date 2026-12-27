@@ -1,0 +1,7 @@
+# crowd/evac_crowd.py が自動生成 (seed=2, 避難者2000人, ONEノード300人)
+MovementModel.rngSeed = 2
+Scenario.endTime = 21600
+Group1.nrofHosts = 300
+MovementModel.worldSize = 2283, 1847
+ExternalMovement.file = crowd/out/evac_trace_seed2.txt
+Events1.filePath = crowd/out/evac_events_seed2.txt

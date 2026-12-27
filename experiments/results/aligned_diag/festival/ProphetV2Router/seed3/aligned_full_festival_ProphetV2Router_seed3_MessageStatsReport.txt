@@ -1,0 +1,20 @@
+Message stats for scenario aligned_full_festival_ProphetV2Router_seed3
+sim_time: 32400.0000
+created: 2875
+started: 871931
+relayed: 854270
+aborted: 17609
+dropped: 851975
+removed: 0
+delivered: 612
+delivery_prob: 0.2129
+response_prob: 0.0000
+overhead_ratio: 1394.8660
+latency_avg: 308.1961
+latency_med: 216.5000
+hopcount_avg: 3.4003
+hopcount_med: 3
+buffertime_avg: 82.0367
+buffertime_med: 32.5000
+rtt_avg: NaN
+rtt_med: NaN

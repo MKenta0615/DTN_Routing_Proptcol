@@ -1,0 +1,20 @@
+Message stats for scenario aligned_nodes_sanga_n800_ProphetRouterFuzzy_seed2
+sim_time: 16080.0000
+created: 1246
+started: 1992097
+relayed: 1982127
+aborted: 9774
+dropped: 1977841
+removed: 0
+delivered: 332
+delivery_prob: 0.2665
+response_prob: 0.0000
+overhead_ratio: 5969.2620
+latency_avg: 699.0151
+latency_med: 580.5000
+hopcount_avg: 8.7560
+hopcount_med: 7
+buffertime_avg: 60.6426
+buffertime_med: 23.5000
+rtt_avg: NaN
+rtt_med: NaN

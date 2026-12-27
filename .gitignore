@@ -5,3 +5,4 @@ __pycache__/
 *.class
 experiments/.build/
 experiments/.build_festival/
+*ConnectivityONEReport.txt

@@ -1,0 +1,7 @@
+来場 8000人 / 座席候補 14149 / グループ 3336 / 出発地 6
+歩行シミュレーション:
+  [arrival] 人数=8000 終了時刻=8700s 強制到着=1072
+  [halftime] 人数=3560 終了時刻=10027s 強制到着=0
+  [exit] 人数=8000 終了時刻=16079s 強制到着=3210
+設定: /Users/mutoukenta/特研/Prophet_Routing_Protocol/crowd/out/sanga_settings_seed3.txt
+出力: sanga_trace_seed3.txt (1658040行) ONEノード=800 world=1049x359 server=[655.4, 206.6]

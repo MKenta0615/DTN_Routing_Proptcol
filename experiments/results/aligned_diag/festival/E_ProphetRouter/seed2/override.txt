@@ -1,0 +1,6 @@
+Group.router = E_ProphetRouter
+MovementModel.rngSeed = 2
+Scenario.name = aligned_full_festival_E_ProphetRouter_seed2
+Report.reportDir = /private/tmp/claude-501/s/357729761284/scratchpad/diag/out/festival/E_ProphetRouter/seed2/
+Scenario.endTime = 32400
+Events1.filePath = experiments/aligned/inputs_full/events_festival_seed2.txt

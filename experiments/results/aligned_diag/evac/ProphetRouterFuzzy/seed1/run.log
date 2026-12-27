@@ -1,0 +1,9 @@
+Run 1/1
+Running simulation 'aligned_full_evac_ProphetRouterFuzzy_seed1'
+60.0 8598: 143.29 1/s
+120.0 13356: 79.30 1/s
+180.0 21008: 127.52 1/s
+182.5 21600: 236.24 1/s
+Simulation done in 182.30s
+---
+All done in 185.08s

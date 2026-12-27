@@ -1,0 +1,9 @@
+Group.router = E_ProphetRouter
+MovementModel.rngSeed = 3
+Scenario.name = sanga_E_ProphetRouter_seed3
+Scenario.endTime = 16080
+Report.reportDir = experiments/results/sanga/E_ProphetRouter/seed3/
+Group1.nrofHosts = 800
+MovementModel.worldSize = 1049, 359
+ExternalMovement.file = crowd/out/sanga_trace_seed3.txt
+Events1.filePath = crowd/out/sanga_reviews_seed3.txt

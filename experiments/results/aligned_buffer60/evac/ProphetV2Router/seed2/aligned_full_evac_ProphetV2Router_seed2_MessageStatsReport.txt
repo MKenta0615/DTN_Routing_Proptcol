@@ -1,0 +1,20 @@
+Message stats for scenario aligned_full_evac_ProphetV2Router_seed2
+sim_time: 21600.0000
+created: 1797
+started: 198572
+relayed: 196516
+aborted: 2054
+dropped: 196043
+removed: 0
+delivered: 1346
+delivery_prob: 0.7490
+response_prob: 0.0000
+overhead_ratio: 145.0000
+latency_avg: 448.4001
+latency_med: 239.0000
+hopcount_avg: 4.7994
+hopcount_med: 4
+buffertime_avg: 1166.1119
+buffertime_med: 1284.0000
+rtt_avg: NaN
+rtt_med: NaN

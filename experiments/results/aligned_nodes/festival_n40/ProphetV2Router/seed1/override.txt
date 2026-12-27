@@ -1,0 +1,7 @@
+Group.router = ProphetV2Router
+MovementModel.rngSeed = 1
+Scenario.name = aligned_nodes_festival_n40_ProphetV2Router_seed1
+Report.reportDir = experiments/results/aligned_nodes/festival_n40/ProphetV2Router/seed1/
+Group1.nrofHosts = 40
+Events1.filePath = experiments/aligned/inputs_full/events_festival_n40_seed1.txt
+Scenario.endTime = 32400

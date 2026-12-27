@@ -1,0 +1,6 @@
+pred_bothzero 2
+pred_equal 2
+pred_higher 871305
+recv_buffer_lt20 859259
+rereceive 774751
+start 871307

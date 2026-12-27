@@ -1,0 +1,11 @@
+Group.router = E_ProphetRouter
+MovementModel.rngSeed = 1
+Scenario.name = ncalib_sanga_n800
+Report.reportDir = experiments/results/node_calib/sanga_n800/
+Scenario.endTime = 16080
+Group1.nrofHosts = 800
+Events.nrof = 0
+Report.nrofReports = 1
+Report.report1 = ConnectivityONEReport
+ExternalMovement.file = crowd/out/sanga_trace_seed1.txt
+MovementModel.worldSize = 1049, 359

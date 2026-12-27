@@ -1,0 +1,13 @@
+Run 1/1
+Running simulation 'aligned_full_sanga_E_ProphetRouter_seed3'
+60.0 5397: 89.91 1/s
+120.1 6519: 18.68 1/s
+180.1 8135: 26.93 1/s
+240.1 9743: 26.80 1/s
+300.1 11086: 22.38 1/s
+360.1 12961: 31.24 1/s
+420.1 14643: 28.04 1/s
+453.4 16080: 43.17 1/s
+Simulation done in 453.31s
+---
+All done in 453.77s

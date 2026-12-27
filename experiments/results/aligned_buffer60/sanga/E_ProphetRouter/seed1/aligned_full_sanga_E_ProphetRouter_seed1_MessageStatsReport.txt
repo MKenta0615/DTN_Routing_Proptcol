@@ -1,0 +1,20 @@
+Message stats for scenario aligned_full_sanga_E_ProphetRouter_seed1
+sim_time: 16080.0000
+created: 1246
+started: 99064
+relayed: 97728
+aborted: 1336
+dropped: 48636
+removed: 49544
+delivered: 781
+delivery_prob: 0.6268
+response_prob: 0.0000
+overhead_ratio: 124.1319
+latency_avg: 577.1882
+latency_med: 457.0000
+hopcount_avg: 4.4738
+hopcount_med: 4
+buffertime_avg: 768.4393
+buffertime_med: 651.5000
+rtt_avg: NaN
+rtt_med: NaN

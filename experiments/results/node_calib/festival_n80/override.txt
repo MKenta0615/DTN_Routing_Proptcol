@@ -1,0 +1,9 @@
+Group.router = E_ProphetRouter
+MovementModel.rngSeed = 1
+Scenario.name = ncalib_festival_n80
+Report.reportDir = experiments/results/node_calib/festival_n80/
+Scenario.endTime = 16080
+Group1.nrofHosts = 80
+Events.nrof = 0
+Report.nrofReports = 1
+Report.report1 = ConnectivityONEReport

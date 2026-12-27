@@ -1,0 +1,4 @@
+Group.router = E_ProphetRouter
+MovementModel.rngSeed = 3
+Scenario.name = festival_scaled_E_ProphetRouter_seed3
+Report.reportDir = experiments/results/festival_scaled/E_ProphetRouter/seed3/

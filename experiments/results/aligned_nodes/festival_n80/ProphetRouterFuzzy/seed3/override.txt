@@ -1,0 +1,7 @@
+Group.router = ProphetRouterFuzzy
+MovementModel.rngSeed = 3
+Scenario.name = aligned_nodes_festival_n80_ProphetRouterFuzzy_seed3
+Report.reportDir = experiments/results/aligned_nodes/festival_n80/ProphetRouterFuzzy/seed3/
+Group1.nrofHosts = 80
+Events1.filePath = experiments/aligned/inputs_full/events_festival_n80_seed3.txt
+Scenario.endTime = 32400
